@@ -1,0 +1,8 @@
+{
+  "name": "gpt-chat", "productName": "GPT Chat", "version": "1.0.0",
+  "description": "Local chat client using the user's ChatGPT plan through supported OAuth",
+  "main": "main.js", "license": "MIT",
+  "scripts": {"start": "electron .", "check": "node --check main.js && node --check auth.js && node --check ui.js && node --test test/*.test.js", "build": "node build.js"},
+  "dependencies": {"marked": "latest", "dompurify": "latest", "mermaid": "latest", "katex": "latest", "@highlightjs/cdn-assets": "latest"},
+  "devDependencies": {"electron": "45.6.1", "@electron/packager": "^18.3.6", "esbuild": "0.21.5"}
+}

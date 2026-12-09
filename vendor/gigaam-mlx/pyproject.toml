@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gigaam-mlx"
+version = "0.4.1"
+description = "Fast speech recognition across 21 languages on Apple Silicon — MLX port of GigaAM-v4, Multilingual-v2, v3 & VAD"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Alex Yakovlev" }]
+keywords = ["speech-recognition", "asr", "russian", "english", "multilingual", "mlx", "apple-silicon", "gigaam", "zapformer", "streaming"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "mlx>=0.25",
+    "numpy",
+    "sentencepiece",
+    "huggingface_hub",
+]
+
+[project.optional-dependencies]
+convert = ["torch>=2.5", "certifi", "gigaam"]
+
+[project.scripts]
+gigaam-mlx = "gigaam_mlx.transcribe:main"
+
+[project.urls]
+Homepage = "https://github.com/aystream/gigaam-mlx"
+"Model Weights (v4 CTC)" = "https://huggingface.co/aystream/GigaAM-v4-e2e-ctc-mlx"
+"Model Weights (v4 RNNT)" = "https://huggingface.co/aystream/GigaAM-v4-e2e-rnnt-mlx"
+"Model Weights (v3 CTC)" = "https://huggingface.co/aystream/GigaAM-v3-e2e-ctc-mlx"
+"Model Weights (v3 RNNT)" = "https://huggingface.co/aystream/GigaAM-v3-e2e-rnnt-mlx"
+"Model Weights (Multilingual v2)" = "https://huggingface.co/aystream/GigaAM-Multilingual-v2-mlx"
+"Model Weights (VAD)" = "https://huggingface.co/aystream/GigaAM-VAD-mlx"
+"Original Model" = "https://github.com/salute-developers/GigaAM"
+
+[tool.setuptools.packages.find]
+include = ["gigaam_mlx"]

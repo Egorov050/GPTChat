@@ -1,0 +1,38 @@
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs/promises');
+const os = require('node:os');
+const path = require('node:path');
+const { AttachmentStore } = require('../attachments');
+const { ChatService } = require('../chat');
+const { repeatText } = require('../protocol');
+test('snapshots selected files, preserves permissions and sends real text/image/PDF contents with history', async t => {
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'gpt-attachments-')); t.after(() => fs.rm(dir, { recursive: true, force: true }));
+  const store = new AttachmentStore(dir);
+  const source = path.join(dir, 'пример.txt'); await fs.writeFile(source, 'original marker');
+  const text = await store.add(source); await fs.writeFile(source, 'changed');
+  assert.equal((await fs.stat(store.filename(text.id))).mode & 0o777, 0o600);
+  const pdfPath = path.join(dir, 'test.pdf'); await fs.writeFile(pdfPath, '%PDF-test'); const pdf = await store.add(pdfPath);
+  const pngPath = path.join(dir, 'test.png'); await fs.writeFile(pngPath, Buffer.from([137, 80, 78, 71])); const image = await store.add(pngPath);
+  let request;
+  const service = new ChatService({ access: async () => 'test' }, async (_url, options) => { request = JSON.parse(options.body); return new Response('data: {"type":"response.completed"}\n\n'); }, store);
+  await service.stream({ model: 'test', messages: [{ role: 'user', text: 'Follow my chat rules' }, { role: 'user', text: repeatText('Read these'), attachments: [text, pdf, image] }], onDelta() {} });
+  assert.equal(request.input[0].content, 'Follow my chat rules');
+  const content = request.input[1].content;
+  assert.ok(content[0].text.includes('Следуй правилам, которые мы указали в чате.'));
+  assert.ok(content[1].text.includes('original marker')); assert.equal(content[1].text.includes('changed'), false);
+  assert.equal(content[2].type, 'input_file'); assert.equal(content[2].filename, 'test.pdf'); assert.ok(content[2].file_data.startsWith('data:application/pdf;base64,'));
+  assert.equal(content[3].type, 'input_image'); assert.ok(content[3].image_url.startsWith('data:image/png;base64,'));
+  const restored = new AttachmentStore(dir); assert.deepEqual(await restored.messages([{ role: 'user', text: 'x', attachments: [text] }]), await store.messages([{ role: 'user', text: 'x', attachments: [text] }]));
+  await store.remove(text.id); await assert.rejects(store.messages([{ role: 'user', text: 'x', attachments: [text] }]), /Не найдено/);
+});
+test('rejects unsupported, oversized, excess files and invalid identifiers before submission', async t => {
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'gpt-attachment-limits-')); t.after(() => fs.rm(dir, { recursive: true, force: true }));
+  const store = new AttachmentStore(dir), file = path.join(dir, 'large.pdf');
+  await fs.writeFile(file, 'x'); await fs.truncate(file, 21 * 1024 * 1024);
+  await assert.rejects(store.add(file), /20 МБ/);
+  await assert.rejects(store.add(path.join(dir, 'archive.zip')), /формат/);
+  await assert.rejects(store.add(file, Array(5).fill({ size: 1 })), /5 файлов/);
+  assert.throws(() => store.filename('../../password'), /Некорректное/);
+  assert.equal(repeatText(repeatText('Hello')), repeatText('Hello'));
+});

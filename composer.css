@@ -1,0 +1,78 @@
+#input-bar{min-height:44px;padding:4px 6px;border-radius:25px;gap:6px;background:#23262c;border-color:#3c4048;box-shadow:0 3px 16px #0002;transition:border-color .15s,box-shadow .15s}
+#input-bar:focus-within{border-color:#6a737e;box-shadow:0 2px 15px #0003}
+#input-bar.is-recording{border-color:#b96c73}
+#input-bar>.icon-button{flex:none;width:30px;height:32px;padding:0;border:0;background:transparent;font-size:24px;font-weight:300;border-radius:50%;color:#d8dde5}
+#input-bar>.icon-button:hover{background:#343a44}
+#input-bar>.icon-button[aria-expanded=true]{background:#343a44}
+#prompt{padding:7px 0;line-height:18px;min-height:32px;font-size:13px;background:transparent}
+#prompt::placeholder{color:#9a9da4}
+.composer-actions{height:34px;gap:4px;flex-shrink:0}
+.composer-actions button{width:32px;height:32px;flex-shrink:0;display:grid;place-items:center}
+.composer-actions svg{width:21px;height:21px;display:block}
+.composer-actions #system-audio{background:#3e69c6;color:#fff}
+.composer-actions #system-audio:hover{background:#4c7bdd}
+.composer-actions #mic{color:#e3e7ee;background:transparent}
+.composer-actions #mic:hover{background:#343a44}
+.composer-actions #mic.recording,.composer-actions #system-audio.recording{background:#a34550;color:white}
+.composer-actions #send{background:#e8edf4;color:#19232e}
+.composer-actions #send:hover{background:white}
+.composer-actions #cancel-voice{width:24px;font-size:22px;color:#e1c5c7}
+#mic-settings .capture-help{margin:0 0 13px;font-size:11px;line-height:1.55;color:#b4bcc8}
+#mic-settings #system-audio-settings{background:transparent;border:0;padding:0;color:#a9c4ff;font-size:11px;text-align:left;line-height:1.5}
+#settings small{font-size:10px;color:#a0abb8;line-height:1.5;display:block}
+#context-messages{max-width:240px;min-width:100px;font-size:11px}
+.attach-menu-item{display:flex;align-items:center;gap:9px;width:100%;padding:10px!important;text-align:left;margin-bottom:12px;background:#343d4b}
+.attach-menu-item svg{width:20px;height:20px;flex:none}
+#attachment-tray{display:flex;gap:7px;overflow:auto;padding:3px 1px 8px;max-height:100px}
+.attachment-chip{display:flex;align-items:center;gap:6px;max-width:260px;flex:none;padding:7px 8px;border:1px solid #465266;border-radius:12px;background:#252d38;font-size:11px}
+.attachment-chip>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:170px}
+.attachment-chip small{color:#a1afbf;font-size:9px;white-space:nowrap}
+.attachment-chip button{border:0;background:transparent;padding:0 3px;font-size:17px;color:#c4ceda}
+.message-files{display:flex;gap:5px;flex-wrap:wrap;margin:0 0 7px}.message-files span{font-size:10px;border:1px solid #465266;border-radius:8px;padding:4px 7px;overflow-wrap:anywhere}
+.message button.repeat-user{display:inline-grid;place-items:center;vertical-align:middle;padding:3px 5px}.repeat-user svg{width:14px;height:14px}
+#settings .window-options{display:flex;gap:8px;margin-bottom:12px}
+#settings #mic-settings{position:static;width:auto;max-height:none;overflow:visible;padding:12px 0;border:0;border-radius:0;background:transparent;box-shadow:none}
+#settings #mic-settings label{font-size:12px;flex-wrap:nowrap}
+#settings #mic-device,#asr-model{min-width:100px;max-width:280px;font-size:11px}
+#settings .private-cursor-label{font-size:12px;align-items:center}
+body.cursor-privacy,body.cursor-privacy *{cursor:default!important}
+#virtual-cursor{position:fixed;left:0;top:0;z-index:2147483647;width:20px;height:26px;pointer-events:none;will-change:transform;color:#fff;filter:drop-shadow(0 1px 1px #0007)}
+#virtual-cursor svg{display:block;width:100%;height:100%}
+/* Quiet model controls and menus, sized for a small overlay window. */
+header{height:48px;min-height:48px;flex-wrap:nowrap;border-bottom:0;gap:7px}
+header>button{border:0;background:transparent;width:30px;height:30px;padding:5px;flex:none;color:#abb1bb}
+header>button svg{width:19px;height:19px;display:block}
+header .spacer{display:block}
+.model-controls{display:flex;gap:6px;min-width:0;align-items:center;flex:0 1 auto}
+.model-controls button{border:0;background:#24272d;border-radius:18px;padding:7px 12px;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.model-controls button:hover,.model-controls button[aria-expanded=true]{background:#30353d}
+header #model{min-width:0;max-width:240px;width:auto;flex:1}
+header #speed{min-width:0;max-width:140px;width:auto;flex:0 1 auto}
+.chat-menu{position:fixed;z-index:100;overflow-y:auto;border:1px solid #45484f;border-radius:15px;background:#26292f;padding:6px;box-shadow:0 10px 35px #0006;max-width:calc(100vw - 20px)}
+.chat-menu button{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;border:0;background:transparent;text-align:left;padding:10px 12px;font-size:13px;border-radius:9px;line-height:1.35;margin:0}
+.chat-menu button:hover,.chat-menu button:focus-visible{background:#383d46;outline:0}
+.chat-menu button span:first-child{overflow-wrap:anywhere}
+.chat-menu button span:last-child{flex:none;color:#c2cad5}
+.chat-menu>button+button{margin-top:2px}
+.chat-menu:not(.model-submenu)>button:first-child{border-bottom:1px solid #42464e;border-radius:9px 9px 0 0;padding-bottom:13px;margin-bottom:4px}
+#settings{padding:8px 14px 12px;max-height:55vh;background:#1b1e24}
+.settings-group{margin:0;padding:11px 0;border-bottom:1px solid #333740}
+.settings-group:last-child{border-bottom:0}
+.settings-group>summary{color:#e0e4ea;font-size:12px;font-weight:500;list-style:none;display:flex;align-items:center;justify-content:space-between;padding:2px 0}
+.settings-group>summary::-webkit-details-marker{display:none}
+.settings-group>summary:after{content:'+';color:#949ca8;font-size:16px;font-weight:400}
+.settings-group[open]>summary{margin-bottom:12px}
+.settings-group[open]>summary:after{content:'−'}
+#settings .settings-group label{display:flex;justify-content:space-between;gap:12px;font-size:11px;margin:10px 0;flex-wrap:nowrap}
+#settings .settings-group select{max-width:65%;min-width:90px;padding:6px 8px;border-radius:8px}
+#settings .settings-group input[type=checkbox]{accent-color:#b9e5d0;margin:0}
+#settings .settings-group .autosend,#settings .settings-group .private-cursor-label{justify-content:flex-start}
+#settings .window-options{margin:12px 0 0;flex-wrap:wrap;gap:6px}
+#settings .window-options button{font-size:11px;padding:7px 10px}
+#settings #mic-settings{padding:0}
+#settings #mic-settings .capture-help{font-size:10px;margin:0 0 8px}
+#settings #vocabulary{min-width:0;width:100%;font-size:11px;line-height:1.5}
+#settings #mic-settings details{margin:12px 0 0}
+#settings #mic-settings summary{font-size:11px}
+@media(max-width:480px){header{padding:5px 8px;gap:4px}.model-controls{gap:4px;flex:1}.model-controls button{padding:7px 9px;font-size:11px}header #speed{max-width:110px}header .spacer{display:none}#settings{padding:7px 12px}.chat-menu button{font-size:12px;padding:10px}.settings-group>summary{font-size:12px}}
+@media(max-width:720px){#input-bar{gap:3px}#input-bar>.icon-button{width:27px}.composer-actions{gap:2px}.composer-actions button{width:30px;height:30px}.composer-actions svg{width:19px;height:19px}#prompt{font-size:12px}#context-messages{max-width:100%}}

@@ -1,0 +1,14 @@
+{
+  "asrModel": "tinyasr",
+  "asrLanguages": "en,ru",
+  "autoSend": true,
+  "aiCorrection": true,
+  "vocabulary": "Python NumPy pandas PostgreSQL Redis Docker Kubernetes FastAPI React TypeScript JavaScript WebSocket API GitHub SQL OpenAI ChatGPT Codex",
+  "fontSize": 11,
+  "pinned": true,
+  "protected": true,
+  "cursorPrivacy": false,
+  "contextMessages": 0,
+  "speed": "fast",
+  "opacity": 1
+}

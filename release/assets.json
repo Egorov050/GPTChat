@@ -1,0 +1,60 @@
+{
+  "tag": "v1.0.0",
+  "assets": [
+    {
+      "name": "runtime-tools.tar.gz",
+      "bytes": 116637162,
+      "sha256": "263cbc3d38fc954dfe37dd24f5ddb9d381145475b5f639a534f8b78eb3df6507"
+    },
+    {
+      "name": "models-tinyasr-en-ru-uk.tar.gz.part000",
+      "bytes": 71443341,
+      "sha256": "5c3f6c1cb16a1154fd5c14be81ce5cbea58bcb076ec7abcc76dad58904242c0e"
+    },
+    {
+      "name": "models-qwen3-asr-0.6b.tar.gz.part000",
+      "bytes": 536870912,
+      "sha256": "6653631bc83f300ae65ac6041321716b709846825016036af9eeac66c1673bc9"
+    },
+    {
+      "name": "models-qwen3-asr-0.6b.tar.gz.part001",
+      "bytes": 260377429,
+      "sha256": "f65936598bae42f20b14d4bfd85b917b38dc18b86dfce275877deb3ef91a2017"
+    },
+    {
+      "name": "models-qwen3-asr-1.7b.tar.gz.part000",
+      "bytes": 536870912,
+      "sha256": "b34778d465330578d85b94dce47b0c92de3d6d7b8e186202977fd702d8961ec6"
+    },
+    {
+      "name": "models-qwen3-asr-1.7b.tar.gz.part001",
+      "bytes": 536870912,
+      "sha256": "7d0d74471ffd5aeccaa8a023467cdff51a61d9e091a2be175595e0d23144de58"
+    },
+    {
+      "name": "models-qwen3-asr-1.7b.tar.gz.part002",
+      "bytes": 536870912,
+      "sha256": "e1f175ecb1740dee1c463e8cf34985874c62c6def00da6a3c7cc91fe11aafe82"
+    },
+    {
+      "name": "models-qwen3-asr-1.7b.tar.gz.part003",
+      "bytes": 458405848,
+      "sha256": "655b16ac4b2e1e01ae0f48e2a0ab46092eb1dc501e9108d6c32b14e679c419a3"
+    },
+    {
+      "name": "models-gigaam-v4-rnnt.tar.gz.part000",
+      "bytes": 441816928,
+      "sha256": "5e668e2d2ceecaaa4d866d831bb43ed32af0d494c63dff020d45795412c9e2ef"
+    },
+    {
+      "name": "GPT-Chat-macOS-arm64.zip",
+      "bytes": 122252797,
+      "sha256": "91d4ff604840b61032dfc59efb249a2edd2eb0f28b489fac50163b928137c0bb"
+    },
+    {
+      "name": "notices.tar.gz",
+      "bytes": 21282,
+      "sha256": "d710bb76888af62e3ae6643cf184f09ca68d5474475e82d2652b250f22eac519"
+    }
+  ]
+}

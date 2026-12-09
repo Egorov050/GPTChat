@@ -1,0 +1,2786 @@
+{
+  "profile": "development",
+  "sources": [
+    "https://www.python.org/",
+    "https://developer.mozilla.org/",
+    "https://www.typescriptlang.org/",
+    "https://dev.java/",
+    "https://learn.microsoft.com/dotnet/",
+    "https://isocpp.org/",
+    "https://go.dev/",
+    "https://www.rust-lang.org/",
+    "https://www.swift.org/",
+    "https://kotlinlang.org/",
+    "https://www.php.net/",
+    "https://www.r-project.org/",
+    "https://www.scala-lang.org/",
+    "https://www.ruby-lang.org/",
+    "https://dart.dev/",
+    "https://elixir-lang.org/",
+    "https://www.erlang.org/",
+    "https://www.lua.org/",
+    "https://www.haskell.org/",
+    "https://julialang.org/",
+    "https://www.gnu.org/software/bash/",
+    "https://webassembly.org/",
+    "https://nodejs.org/",
+    "https://deno.com/",
+    "https://bun.sh/",
+    "https://fastapi.tiangolo.com/",
+    "https://www.djangoproject.com/",
+    "https://flask.palletsprojects.com/",
+    "https://www.starlette.io/",
+    "https://www.uvicorn.org/",
+    "https://gunicorn.org/",
+    "https://docs.aiohttp.org/",
+    "https://docs.pydantic.dev/",
+    "https://www.sqlalchemy.org/",
+    "https://alembic.sqlalchemy.org/",
+    "https://docs.celeryq.dev/",
+    "https://expressjs.com/",
+    "https://nestjs.com/",
+    "https://fastify.dev/",
+    "https://spring.io/",
+    "https://hibernate.org/",
+    "https://quarkus.io/",
+    "https://laravel.com/",
+    "https://symfony.com/",
+    "https://rubyonrails.org/",
+    "https://gin-gonic.com/",
+    "https://actix.rs/",
+    "https://docs.rs/axum/",
+    "https://tokio.rs/",
+    "https://ktor.io/",
+    "https://www.prisma.io/",
+    "https://grpc.io/",
+    "https://graphql.org/",
+    "https://www.openapis.org/",
+    "https://swagger.io/",
+    "https://react.dev/",
+    "https://nextjs.org/",
+    "https://vuejs.org/",
+    "https://nuxt.com/",
+    "https://angular.dev/",
+    "https://svelte.dev/",
+    "https://www.solidjs.com/",
+    "https://astro.build/",
+    "https://remix.run/",
+    "https://redux.js.org/",
+    "https://zustand.docs.pmnd.rs/",
+    "https://mobx.js.org/",
+    "https://tanstack.com/",
+    "https://reactrouter.com/",
+    "https://tailwindcss.com/",
+    "https://getbootstrap.com/",
+    "https://sass-lang.com/",
+    "https://vite.dev/",
+    "https://webpack.js.org/",
+    "https://rollupjs.org/",
+    "https://esbuild.github.io/",
+    "https://babeljs.io/",
+    "https://storybook.js.org/",
+    "https://mui.com/",
+    "https://ui.shadcn.com/",
+    "https://www.electronjs.org/",
+    "https://tauri.app/",
+    "https://reactnative.dev/",
+    "https://flutter.dev/",
+    "https://developer.apple.com/xcode/swiftui/",
+    "https://developer.android.com/compose",
+    "https://numpy.org/",
+    "https://pandas.pydata.org/",
+    "https://scipy.org/",
+    "https://scikit-learn.org/",
+    "https://matplotlib.org/",
+    "https://seaborn.pydata.org/",
+    "https://plotly.com/python/",
+    "https://pola.rs/",
+    "https://arrow.apache.org/",
+    "https://spark.apache.org/",
+    "https://airflow.apache.org/",
+    "https://www.getdbt.com/",
+    "https://duckdb.org/",
+    "https://jupyter.org/",
+    "https://ipython.org/",
+    "https://pytorch.org/",
+    "https://www.tensorflow.org/",
+    "https://keras.io/",
+    "https://docs.jax.dev/",
+    "https://xgboost.readthedocs.io/",
+    "https://lightgbm.readthedocs.io/",
+    "https://catboost.ai/",
+    "https://huggingface.co/",
+    "https://opencv.org/",
+    "https://onnx.ai/",
+    "https://developer.nvidia.com/tensorrt",
+    "https://developer.nvidia.com/cuda-zone",
+    "https://mlflow.org/",
+    "https://wandb.ai/",
+    "https://optuna.org/",
+    "https://dvc.org/",
+    "https://www.langchain.com/",
+    "https://www.llamaindex.ai/",
+    "https://docs.vllm.ai/",
+    "https://ollama.com/",
+    "https://openai.com/",
+    "https://www.postgresql.org/",
+    "https://www.mysql.com/",
+    "https://mariadb.org/",
+    "https://sqlite.org/",
+    "https://learn.microsoft.com/sql/",
+    "https://www.oracle.com/database/",
+    "https://redis.io/",
+    "https://www.mongodb.com/",
+    "https://clickhouse.com/",
+    "https://www.elastic.co/elasticsearch",
+    "https://opensearch.org/",
+    "https://cassandra.apache.org/",
+    "https://kafka.apache.org/",
+    "https://www.rabbitmq.com/",
+    "https://nats.io/",
+    "https://memcached.org/",
+    "https://neo4j.com/",
+    "https://qdrant.tech/",
+    "https://supabase.com/",
+    "https://firebase.google.com/",
+    "https://www.docker.com/",
+    "https://kubernetes.io/",
+    "https://helm.sh/",
+    "https://developer.hashicorp.com/",
+    "https://opentofu.org/",
+    "https://www.ansible.com/",
+    "https://aws.amazon.com/",
+    "https://cloud.google.com/",
+    "https://azure.microsoft.com/",
+    "https://www.cloudflare.com/",
+    "https://vercel.com/",
+    "https://www.netlify.com/",
+    "https://nginx.org/",
+    "https://httpd.apache.org/",
+    "https://traefik.io/",
+    "https://istio.io/",
+    "https://prometheus.io/",
+    "https://grafana.com/",
+    "https://www.jaegertracing.io/",
+    "https://opentelemetry.io/",
+    "https://sentry.io/",
+    "https://www.datadoghq.com/",
+    "https://git-scm.com/",
+    "https://github.com/",
+    "https://about.gitlab.com/",
+    "https://www.jenkins.io/",
+    "https://argo-cd.readthedocs.io/",
+    "https://www.npmjs.com/",
+    "https://pnpm.io/",
+    "https://yarnpkg.com/",
+    "https://pip.pypa.io/",
+    "https://docs.astral.sh/",
+    "https://python-poetry.org/",
+    "https://docs.conda.io/",
+    "https://maven.apache.org/",
+    "https://gradle.org/",
+    "https://doc.rust-lang.org/cargo/",
+    "https://www.nuget.org/",
+    "https://getcomposer.org/",
+    "https://code.visualstudio.com/",
+    "https://www.jetbrains.com/",
+    "https://neovim.io/",
+    "https://www.vim.org/",
+    "https://www.postman.com/",
+    "https://curl.se/",
+    "https://eslint.org/",
+    "https://prettier.io/",
+    "https://mypy-lang.org/",
+    "https://docs.pytest.org/",
+    "https://jestjs.io/",
+    "https://vitest.dev/",
+    "https://playwright.dev/",
+    "https://www.cypress.io/",
+    "https://www.selenium.dev/",
+    "https://junit.org/",
+    "https://testcontainers.com/",
+    "https://www.rfc-editor.org/",
+    "https://www.openssh.com/",
+    "https://oauth.net/",
+    "https://openid.net/",
+    "https://www.json.org/",
+    "https://yaml.org/",
+    "https://protobuf.dev/",
+    "https://owasp.org/"
+  ],
+  "terms": [
+    {
+      "term": "Python",
+      "aliases": [
+        "питон",
+        "питона",
+        "питоне",
+        "питоном",
+        "пайтон",
+        "пітон"
+      ],
+      "ambiguous": [
+        "Python",
+        "питон",
+        "питона",
+        "питоне",
+        "питоном",
+        "пітон",
+        "пайтон"
+      ]
+    },
+    {
+      "term": "JavaScript",
+      "aliases": [
+        "JS",
+        "джаваскрипт",
+        "джава скрипт",
+        "джаваскрипта",
+        "джаваскрипте",
+        "джей эс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "TypeScript",
+      "aliases": [
+        "TS",
+        "тайпскрипт",
+        "тайп скрипт",
+        "тайпскрипта",
+        "тайпскрипте",
+        "ти эс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Java",
+      "aliases": [
+        "джава",
+        "джавы",
+        "джаве",
+        "джаву"
+      ],
+      "ambiguous": [
+        "Java"
+      ]
+    },
+    {
+      "term": "C",
+      "aliases": [
+        "си",
+        "язык си"
+      ],
+      "ambiguous": [
+        "C",
+        "си"
+      ]
+    },
+    {
+      "term": "C#",
+      "aliases": [
+        "C Sharp",
+        "си шарп",
+        "сишарп",
+        "си шарпа",
+        "си шарпе"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "C++",
+      "aliases": [
+        "CPP",
+        "си плюс плюс",
+        "сиплюсплюс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Go",
+      "aliases": [
+        "Golang",
+        "го",
+        "гоу",
+        "голанг",
+        "голанга",
+        "голанге"
+      ],
+      "ambiguous": [
+        "Go",
+        "го",
+        "гоу"
+      ]
+    },
+    {
+      "term": "Rust",
+      "aliases": [
+        "раст",
+        "раста",
+        "расте",
+        "растом",
+        "руст"
+      ],
+      "ambiguous": [
+        "Rust",
+        "раст",
+        "раста",
+        "расте",
+        "растом",
+        "руст"
+      ]
+    },
+    {
+      "term": "Swift",
+      "aliases": [
+        "свифт",
+        "свифта",
+        "свифте"
+      ],
+      "ambiguous": [
+        "Swift",
+        "свифт",
+        "свифта",
+        "свифте"
+      ]
+    },
+    {
+      "term": "Kotlin",
+      "aliases": [
+        "котлин",
+        "котлина",
+        "котлине"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "PHP",
+      "aliases": [
+        "пхп",
+        "пи эйч пи"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "R",
+      "aliases": [
+        "эр",
+        "язык эр"
+      ],
+      "ambiguous": [
+        "R",
+        "эр"
+      ]
+    },
+    {
+      "term": "Scala",
+      "aliases": [
+        "скала",
+        "скалы",
+        "скале",
+        "скалу"
+      ],
+      "ambiguous": [
+        "Scala",
+        "скала",
+        "скалы",
+        "скале",
+        "скалу"
+      ]
+    },
+    {
+      "term": "Ruby",
+      "aliases": [
+        "руби"
+      ],
+      "ambiguous": [
+        "Ruby",
+        "руби"
+      ]
+    },
+    {
+      "term": "Dart",
+      "aliases": [
+        "дарт",
+        "дарта",
+        "дарте"
+      ],
+      "ambiguous": [
+        "Dart",
+        "дарт",
+        "дарта",
+        "дарте"
+      ]
+    },
+    {
+      "term": "Elixir",
+      "aliases": [
+        "эликсир",
+        "эликсира",
+        "эликсире"
+      ],
+      "ambiguous": [
+        "Elixir",
+        "эликсир",
+        "эликсира",
+        "эликсире"
+      ]
+    },
+    {
+      "term": "Erlang",
+      "aliases": [
+        "эрланг",
+        "эрланга",
+        "эрланге"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Lua",
+      "aliases": [
+        "луа"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Haskell",
+      "aliases": [
+        "хаскелл",
+        "хаскель",
+        "хаскелла"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Julia",
+      "aliases": [
+        "джулия",
+        "джулии"
+      ],
+      "ambiguous": [
+        "Julia",
+        "джулия",
+        "джулии"
+      ]
+    },
+    {
+      "term": "Bash",
+      "aliases": [
+        "баш",
+        "баша",
+        "баше"
+      ],
+      "ambiguous": [
+        "Bash",
+        "баш",
+        "баша",
+        "баше"
+      ]
+    },
+    {
+      "term": "PowerShell",
+      "aliases": [
+        "пауэршелл",
+        "пауэр шелл",
+        "повершелл"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "SQL",
+      "aliases": [
+        "эс кью эл",
+        "эс кью эль",
+        "эс кью ел",
+        "эскюэль",
+        "сиквел"
+      ],
+      "ambiguous": [
+        "сиквел"
+      ]
+    },
+    {
+      "term": "HTML",
+      "aliases": [
+        "эйч ти эм эл",
+        "хтмл"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "CSS",
+      "aliases": [
+        "си эс эс",
+        "цсс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "WebAssembly",
+      "aliases": [
+        "Wasm",
+        "вебассембли",
+        "веб ассембли",
+        "васм"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Node.js",
+      "aliases": [
+        "NodeJS",
+        "Node JS",
+        "нода",
+        "ноды",
+        "ноде",
+        "ноду",
+        "нодой",
+        "ноуд джей эс"
+      ],
+      "ambiguous": [
+        "нода",
+        "ноды",
+        "ноде",
+        "ноду",
+        "нодой"
+      ]
+    },
+    {
+      "term": "Deno",
+      "aliases": [
+        "дено"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Bun",
+      "aliases": [
+        "бан",
+        "бана",
+        "бане"
+      ],
+      "ambiguous": [
+        "Bun",
+        "бан",
+        "бана",
+        "бане"
+      ]
+    },
+    {
+      "term": ".NET",
+      "aliases": [
+        "DotNet",
+        "дотнет",
+        "дот нет",
+        "дотнета",
+        "дотнете"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "JVM",
+      "aliases": [
+        "джей ви эм",
+        "джейвием"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "FastAPI",
+      "aliases": [
+        "FastAppie",
+        "FastAppy",
+        "Fast API",
+        "фастапи",
+        "фаст апи",
+        "фастапі",
+        "фаст апі"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Django",
+      "aliases": [
+        "джанго"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Flask",
+      "aliases": [
+        "фласк",
+        "фласка",
+        "фласке"
+      ],
+      "ambiguous": [
+        "Flask"
+      ]
+    },
+    {
+      "term": "Starlette",
+      "aliases": [
+        "старлетт",
+        "старлет",
+        "старлетте"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Uvicorn",
+      "aliases": [
+        "ювикорн",
+        "увикорн",
+        "ювикорна"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Gunicorn",
+      "aliases": [
+        "ганикорн",
+        "гуникорн",
+        "ганикорна"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "aiohttp",
+      "aliases": [
+        "айо эйч ти ти пи",
+        "айо хттп",
+        "аиохттп"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Pydantic",
+      "aliases": [
+        "пайдантик",
+        "пидантик",
+        "пайдантика",
+        "пайдантике"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "SQLAlchemy",
+      "aliases": [
+        "SQL Alchemy",
+        "эскюэль алхеми",
+        "склалхеми",
+        "сиквел алхеми"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Alembic",
+      "aliases": [
+        "алембик",
+        "алембика",
+        "алембике"
+      ],
+      "ambiguous": [
+        "Alembic"
+      ]
+    },
+    {
+      "term": "Celery",
+      "aliases": [
+        "селери"
+      ],
+      "ambiguous": [
+        "Celery"
+      ]
+    },
+    {
+      "term": "Express",
+      "aliases": [
+        "Express.js",
+        "экспресс",
+        "экспресса",
+        "экспрессе"
+      ],
+      "ambiguous": [
+        "Express",
+        "экспресс",
+        "экспресса",
+        "экспрессе"
+      ]
+    },
+    {
+      "term": "NestJS",
+      "aliases": [
+        "Nest JS",
+        "нест джей эс",
+        "нестджс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Fastify",
+      "aliases": [
+        "фастифай",
+        "фастифая"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Spring Boot",
+      "aliases": [
+        "SpringBoot",
+        "спринг бут",
+        "спрингбута",
+        "спринг буте"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Spring Framework",
+      "aliases": [
+        "спринг фреймворк"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Hibernate",
+      "aliases": [
+        "хайбернейт",
+        "хибернейт",
+        "хайбернейта"
+      ],
+      "ambiguous": [
+        "Hibernate"
+      ]
+    },
+    {
+      "term": "Quarkus",
+      "aliases": [
+        "кваркус",
+        "кваркуса"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "ASP.NET Core",
+      "aliases": [
+        "ASP NET Core",
+        "эй эс пи дот нет кор",
+        "аспнет кор"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Entity Framework",
+      "aliases": [
+        "EF Core",
+        "энтити фреймворк",
+        "эф кор"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Laravel",
+      "aliases": [
+        "ларавел",
+        "ларавель",
+        "ларавела",
+        "ларавеле"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Symfony",
+      "aliases": [
+        "симфони",
+        "симфони фреймворк"
+      ],
+      "ambiguous": [
+        "Symfony",
+        "симфони"
+      ]
+    },
+    {
+      "term": "Ruby on Rails",
+      "aliases": [
+        "Rails",
+        "руби он рейлс",
+        "рейлс"
+      ],
+      "ambiguous": [
+        "Rails"
+      ]
+    },
+    {
+      "term": "Gin",
+      "aliases": [
+        "гин",
+        "джин"
+      ],
+      "ambiguous": [
+        "Gin",
+        "гин",
+        "джин"
+      ]
+    },
+    {
+      "term": "Actix Web",
+      "aliases": [
+        "Actix",
+        "актикс",
+        "актикс веб"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Axum",
+      "aliases": [
+        "аксум",
+        "аксума"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Tokio",
+      "aliases": [
+        "токио",
+        "токио рантайм"
+      ],
+      "ambiguous": [
+        "Tokio",
+        "токио"
+      ]
+    },
+    {
+      "term": "Ktor",
+      "aliases": [
+        "ктор",
+        "кэйтор"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Prisma",
+      "aliases": [
+        "призма",
+        "призмы",
+        "призме"
+      ],
+      "ambiguous": [
+        "Prisma",
+        "призма",
+        "призмы",
+        "призме"
+      ]
+    },
+    {
+      "term": "gRPC",
+      "aliases": [
+        "джи ар пи си",
+        "грпц",
+        "грпс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "GraphQL",
+      "aliases": [
+        "Graph QL",
+        "графкьюэл",
+        "граф кью эл",
+        "графкьюэль"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "REST",
+      "aliases": [
+        "рест",
+        "рест апи",
+        "REST API"
+      ],
+      "ambiguous": [
+        "REST",
+        "рест"
+      ]
+    },
+    {
+      "term": "OpenAPI",
+      "aliases": [
+        "Open API",
+        "опенапи",
+        "опен апи"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Swagger",
+      "aliases": [
+        "сваггер",
+        "сваггера",
+        "сваггере"
+      ],
+      "ambiguous": [
+        "Swagger"
+      ]
+    },
+    {
+      "term": "WebSocket",
+      "aliases": [
+        "WebSockets",
+        "Web Socket",
+        "Web Sockets",
+        "wepsocket",
+        "wepsockets",
+        "вебсокет",
+        "веб сокет",
+        "вебсокеты",
+        "вебсокетов",
+        "вебсокетах"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "React",
+      "aliases": [
+        "React.js",
+        "реакт",
+        "реакта",
+        "реакте",
+        "реактом",
+        "ріакт"
+      ],
+      "ambiguous": [
+        "React",
+        "реакт",
+        "реакта",
+        "реакте",
+        "реактом",
+        "ріакт"
+      ]
+    },
+    {
+      "term": "Next.js",
+      "aliases": [
+        "NextJS",
+        "Next JS",
+        "некст",
+        "некст джей эс",
+        "некста",
+        "нексте"
+      ],
+      "ambiguous": [
+        "некст"
+      ]
+    },
+    {
+      "term": "Vue.js",
+      "aliases": [
+        "Vue",
+        "VueJS",
+        "вью",
+        "вью джей эс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Nuxt",
+      "aliases": [
+        "Nuxt.js",
+        "накст",
+        "нукст",
+        "накста"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Angular",
+      "aliases": [
+        "ангуляр",
+        "ангуляра",
+        "ангуляре"
+      ],
+      "ambiguous": [
+        "Angular"
+      ]
+    },
+    {
+      "term": "Svelte",
+      "aliases": [
+        "свелт",
+        "свелта",
+        "свелте"
+      ],
+      "ambiguous": [
+        "Svelte"
+      ]
+    },
+    {
+      "term": "SvelteKit",
+      "aliases": [
+        "Svelte Kit",
+        "свелткит",
+        "свелт кит"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "SolidJS",
+      "aliases": [
+        "Solid JS",
+        "солид джей эс",
+        "солидджс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Astro",
+      "aliases": [
+        "астро"
+      ],
+      "ambiguous": [
+        "Astro",
+        "астро"
+      ]
+    },
+    {
+      "term": "Remix",
+      "aliases": [
+        "ремикс",
+        "ремикса",
+        "ремиксе"
+      ],
+      "ambiguous": [
+        "Remix",
+        "ремикс",
+        "ремикса",
+        "ремиксе"
+      ]
+    },
+    {
+      "term": "Redux",
+      "aliases": [
+        "редакс",
+        "редакса",
+        "редаксе"
+      ],
+      "ambiguous": [
+        "Redux"
+      ]
+    },
+    {
+      "term": "Zustand",
+      "aliases": [
+        "зустанд",
+        "цустанд",
+        "зустанда"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "MobX",
+      "aliases": [
+        "Mob X",
+        "мобикс",
+        "мобэкс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "TanStack Query",
+      "aliases": [
+        "React Query",
+        "танстек квери",
+        "реакт квери"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "React Router",
+      "aliases": [
+        "реакт роутер",
+        "реакт роутера"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Tailwind CSS",
+      "aliases": [
+        "Tailwind",
+        "тейлвинд",
+        "тэйлвинд",
+        "тейлвинда",
+        "тейлвинде"
+      ],
+      "ambiguous": [
+        "Tailwind"
+      ]
+    },
+    {
+      "term": "Bootstrap",
+      "aliases": [
+        "бутстрап",
+        "бутстрапа",
+        "бутстрапе"
+      ],
+      "ambiguous": [
+        "Bootstrap",
+        "бутстрап",
+        "бутстрапа",
+        "бутстрапе"
+      ]
+    },
+    {
+      "term": "Sass",
+      "aliases": [
+        "сасс",
+        "сасса",
+        "сассе"
+      ],
+      "ambiguous": [
+        "Sass"
+      ]
+    },
+    {
+      "term": "Vite",
+      "aliases": [
+        "вит",
+        "вайт",
+        "вита",
+        "вите"
+      ],
+      "ambiguous": [
+        "вит",
+        "вайт",
+        "вита",
+        "вите"
+      ]
+    },
+    {
+      "term": "Webpack",
+      "aliases": [
+        "вебпак",
+        "вебпака",
+        "вебпаке"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Rollup",
+      "aliases": [
+        "роллап",
+        "роллапа"
+      ],
+      "ambiguous": [
+        "Rollup"
+      ]
+    },
+    {
+      "term": "esbuild",
+      "aliases": [
+        "эсбилд",
+        "эс билд"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Babel",
+      "aliases": [
+        "бабель",
+        "бейбл",
+        "бабеля"
+      ],
+      "ambiguous": [
+        "Babel",
+        "бабель",
+        "бабеля"
+      ]
+    },
+    {
+      "term": "Storybook",
+      "aliases": [
+        "сторибук",
+        "стори бук",
+        "сторибука"
+      ],
+      "ambiguous": [
+        "Storybook"
+      ]
+    },
+    {
+      "term": "Material UI",
+      "aliases": [
+        "MUI",
+        "материал ю ай",
+        "эм ю ай"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "shadcn/ui",
+      "aliases": [
+        "shadcn",
+        "шадсиэн",
+        "шадцн"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Electron",
+      "aliases": [
+        "электрон",
+        "электрона",
+        "электроне"
+      ],
+      "ambiguous": [
+        "Electron",
+        "электрон",
+        "электрона",
+        "электроне"
+      ]
+    },
+    {
+      "term": "Tauri",
+      "aliases": [
+        "таури"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "React Native",
+      "aliases": [
+        "реакт нейтив",
+        "реакт нейтива"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Flutter",
+      "aliases": [
+        "флаттер",
+        "флаттера",
+        "флаттере"
+      ],
+      "ambiguous": [
+        "Flutter"
+      ]
+    },
+    {
+      "term": "SwiftUI",
+      "aliases": [
+        "Swift UI",
+        "свифт ю ай",
+        "свифтуай"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Jetpack Compose",
+      "aliases": [
+        "джетпак компоуз",
+        "джетпак композ"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "NumPy",
+      "aliases": [
+        "Num Py",
+        "нампай",
+        "нам пай",
+        "нумпай",
+        "нум пай",
+        "нампи",
+        "нумпи"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "pandas",
+      "aliases": [
+        "пандас",
+        "пандаз",
+        "пандаса",
+        "пандасе"
+      ],
+      "ambiguous": [
+        "pandas"
+      ]
+    },
+    {
+      "term": "SciPy",
+      "aliases": [
+        "Sci Py",
+        "сайпай",
+        "сай пай"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "scikit-learn",
+      "aliases": [
+        "sklearn",
+        "Scikit Learn",
+        "сайкит лерн",
+        "сцикит лерн",
+        "склерн"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Matplotlib",
+      "aliases": [
+        "матплотлиб",
+        "матплотлиба",
+        "матплотлибе"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Seaborn",
+      "aliases": [
+        "сиборн",
+        "сиборна"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Plotly",
+      "aliases": [
+        "плотли"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Polars",
+      "aliases": [
+        "поларс",
+        "поларса",
+        "поларсе"
+      ],
+      "ambiguous": [
+        "Polars"
+      ]
+    },
+    {
+      "term": "Apache Arrow",
+      "aliases": [
+        "PyArrow",
+        "апач арроу",
+        "пайарроу"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Apache Spark",
+      "aliases": [
+        "PySpark",
+        "апач спарк",
+        "пайспарк",
+        "пайспарка"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Apache Airflow",
+      "aliases": [
+        "Airflow",
+        "эйрфлоу",
+        "аирфлоу"
+      ],
+      "ambiguous": [
+        "Airflow"
+      ]
+    },
+    {
+      "term": "dbt",
+      "aliases": [
+        "ди би ти",
+        "дбт"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "DuckDB",
+      "aliases": [
+        "Duck DB",
+        "дакдиби",
+        "дак диби"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Jupyter",
+      "aliases": [
+        "джупитер",
+        "джупитера",
+        "джупитере",
+        "юпитер",
+        "юпитере"
+      ],
+      "ambiguous": [
+        "Jupyter",
+        "юпитер",
+        "юпитере"
+      ]
+    },
+    {
+      "term": "IPython",
+      "aliases": [
+        "айпайтон",
+        "айпитон"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "PyTorch",
+      "aliases": [
+        "Py Torch",
+        "пайторч",
+        "пай торч",
+        "пайторча",
+        "пайторче"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "TensorFlow",
+      "aliases": [
+        "Tensor Flow",
+        "тензорфлоу",
+        "тенсорфлоу",
+        "тензор флоу"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Keras",
+      "aliases": [
+        "керас",
+        "кераса",
+        "керасе"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "JAX",
+      "aliases": [
+        "джакс",
+        "джакса"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "XGBoost",
+      "aliases": [
+        "XG Boost",
+        "иксджибуст",
+        "икс джи буст"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "LightGBM",
+      "aliases": [
+        "Light GBM",
+        "лайтджибиэм",
+        "лайт джи би эм"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "CatBoost",
+      "aliases": [
+        "Cat Boost",
+        "кэтбуст",
+        "катбуст",
+        "кэт буст"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Hugging Face",
+      "aliases": [
+        "HuggingFace",
+        "хаггинг фейс",
+        "хагингфейс",
+        "хаггингфейс"
+      ],
+      "ambiguous": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "term": "Transformers",
+      "aliases": [
+        "трансформерс",
+        "хаггинг фейс трансформерс"
+      ],
+      "ambiguous": [
+        "Transformers",
+        "трансформерс"
+      ]
+    },
+    {
+      "term": "OpenCV",
+      "aliases": [
+        "Open CV",
+        "опенсиви",
+        "опен си ви"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "ONNX",
+      "aliases": [
+        "оннкс",
+        "онекс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "TensorRT",
+      "aliases": [
+        "Tensor RT",
+        "тензор эр ти",
+        "тенсор эр ти"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "CUDA",
+      "aliases": [
+        "куда",
+        "куды",
+        "куде",
+        "куду"
+      ],
+      "ambiguous": [
+        "CUDA",
+        "куда",
+        "куды",
+        "куде",
+        "куду"
+      ]
+    },
+    {
+      "term": "MLflow",
+      "aliases": [
+        "ML Flow",
+        "эм эл флоу",
+        "млфлоу"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Weights & Biases",
+      "aliases": [
+        "Weights and Biases",
+        "wandb",
+        "вейтс энд байасес",
+        "вандби"
+      ],
+      "ambiguous": [
+        "Weights & Biases",
+        "Weights and Biases"
+      ]
+    },
+    {
+      "term": "Optuna",
+      "aliases": [
+        "оптуна",
+        "оптуны",
+        "оптуне"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "DVC",
+      "aliases": [
+        "ди ви си",
+        "двц"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "LangChain",
+      "aliases": [
+        "Lang Chain",
+        "лангчейн",
+        "лэнгчейн",
+        "ланг чейн"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "LlamaIndex",
+      "aliases": [
+        "Llama Index",
+        "ламаиндекс",
+        "лама индекс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "vLLM",
+      "aliases": [
+        "ви эл эл эм",
+        "вллм"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Ollama",
+      "aliases": [
+        "оллама",
+        "олламы",
+        "олламе"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "OpenAI",
+      "aliases": [
+        "Open AI",
+        "опенай",
+        "опен ай",
+        "опен эй ай",
+        "оупен ай"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "ChatGPT",
+      "aliases": [
+        "Chat GPT",
+        "чатгпт",
+        "чат гпт",
+        "чат джипити",
+        "чат джи пи ти"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Codex",
+      "aliases": [
+        "кодекс",
+        "кодекса",
+        "кодексе"
+      ],
+      "ambiguous": [
+        "Codex",
+        "кодекс",
+        "кодекса",
+        "кодексе"
+      ]
+    },
+    {
+      "term": "PostgreSQL",
+      "aliases": [
+        "Postgres",
+        "Postgre SQL",
+        "postger SQL",
+        "post-griscal",
+        "post gre SQL",
+        "постгрес",
+        "постгреса",
+        "постгресе",
+        "постгресом",
+        "постгрескьюэль",
+        "постгре эс кью эль",
+        "постгре скюел"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "MySQL",
+      "aliases": [
+        "My SQL",
+        "майэскюэль",
+        "май эс кью эл",
+        "майсиквел",
+        "мускул",
+        "мускула",
+        "мускуле"
+      ],
+      "ambiguous": [
+        "мускул",
+        "мускула",
+        "мускуле"
+      ]
+    },
+    {
+      "term": "MariaDB",
+      "aliases": [
+        "Maria DB",
+        "мариадиби",
+        "мария диби"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "SQLite",
+      "aliases": [
+        "SQL Lite",
+        "эскюэлайт",
+        "эс кью лайт",
+        "сиквелайт"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Microsoft SQL Server",
+      "aliases": [
+        "MSSQL",
+        "MS SQL",
+        "эм эс эс кью эл",
+        "эм эс сиквел"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Oracle Database",
+      "aliases": [
+        "Oracle DB",
+        "оракл",
+        "оракла",
+        "оракле"
+      ],
+      "ambiguous": [
+        "оракл",
+        "оракла",
+        "оракле"
+      ]
+    },
+    {
+      "term": "Redis",
+      "aliases": [
+        "редис",
+        "редиса",
+        "редисе",
+        "редисом",
+        "редіс",
+        "редісі"
+      ],
+      "ambiguous": [
+        "Redis",
+        "редис",
+        "редиса",
+        "редисе",
+        "редисом",
+        "редіс",
+        "редісі"
+      ]
+    },
+    {
+      "term": "MongoDB",
+      "aliases": [
+        "Mongo DB",
+        "монгодиби",
+        "монго диби",
+        "монга",
+        "монги",
+        "монге"
+      ],
+      "ambiguous": [
+        "монга",
+        "монги",
+        "монге"
+      ]
+    },
+    {
+      "term": "ClickHouse",
+      "aliases": [
+        "Click House",
+        "кликхаус",
+        "клик хаус",
+        "кликхауса",
+        "кликхаусе"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Elasticsearch",
+      "aliases": [
+        "Elastic Search",
+        "эластиксерч",
+        "эластик сёрч",
+        "эластик",
+        "эластика",
+        "эластике"
+      ],
+      "ambiguous": [
+        "эластик",
+        "эластика",
+        "эластике"
+      ]
+    },
+    {
+      "term": "OpenSearch",
+      "aliases": [
+        "Open Search",
+        "опенсерч",
+        "опен сёрч"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Apache Cassandra",
+      "aliases": [
+        "Cassandra",
+        "кассандра",
+        "кассандры",
+        "кассандре"
+      ],
+      "ambiguous": [
+        "кассандра",
+        "кассандры",
+        "кассандре",
+        "Cassandra"
+      ]
+    },
+    {
+      "term": "Apache Kafka",
+      "aliases": [
+        "Kafka",
+        "кафка",
+        "кафки",
+        "кафке",
+        "кафку"
+      ],
+      "ambiguous": [
+        "кафка",
+        "кафки",
+        "кафке",
+        "кафку",
+        "Kafka"
+      ]
+    },
+    {
+      "term": "RabbitMQ",
+      "aliases": [
+        "Rabbit MQ",
+        "рэббит эм кью",
+        "раббитэмкью",
+        "рэббит"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "NATS",
+      "aliases": [
+        "натс",
+        "натса"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Memcached",
+      "aliases": [
+        "мемкешд",
+        "мемкэшд",
+        "мемкеш",
+        "мемкеша"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Neo4j",
+      "aliases": [
+        "Neo 4j",
+        "неофорджей",
+        "нео фор джей"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Qdrant",
+      "aliases": [
+        "квадрант",
+        "квадранта",
+        "квадранте"
+      ],
+      "ambiguous": [
+        "квадрант",
+        "квадранта",
+        "квадранте"
+      ]
+    },
+    {
+      "term": "Supabase",
+      "aliases": [
+        "Supa Base",
+        "супабейс",
+        "супабейз",
+        "супабейса"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Firebase",
+      "aliases": [
+        "Fire Base",
+        "файрбейс",
+        "файербейс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Docker",
+      "aliases": [
+        "докер",
+        "докера",
+        "докере",
+        "докером"
+      ],
+      "ambiguous": [
+        "Docker"
+      ]
+    },
+    {
+      "term": "Docker Compose",
+      "aliases": [
+        "докер компоуз",
+        "докер композ",
+        "докер компоуза"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Kubernetes",
+      "aliases": [
+        "K8s",
+        "кубернетес",
+        "кубернетис",
+        "кубернетесом",
+        "кубернетесе",
+        "кубер",
+        "кубера",
+        "кубере",
+        "куберы"
+      ],
+      "ambiguous": [
+        "кубер",
+        "кубера",
+        "кубере",
+        "куберы"
+      ]
+    },
+    {
+      "term": "Helm",
+      "aliases": [
+        "хелм",
+        "хелма",
+        "хелме"
+      ],
+      "ambiguous": [
+        "Helm"
+      ]
+    },
+    {
+      "term": "Terraform",
+      "aliases": [
+        "терраформ",
+        "терраформа",
+        "терраформе"
+      ],
+      "ambiguous": [
+        "Terraform"
+      ]
+    },
+    {
+      "term": "OpenTofu",
+      "aliases": [
+        "Open Tofu",
+        "опентофу",
+        "опен тофу"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Ansible",
+      "aliases": [
+        "ансибл",
+        "энсибл",
+        "ансибла",
+        "ансибле"
+      ],
+      "ambiguous": [
+        "Ansible"
+      ]
+    },
+    {
+      "term": "AWS",
+      "aliases": [
+        "Amazon Web Services",
+        "эй дабл ю эс",
+        "авс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Amazon EC2",
+      "aliases": [
+        "EC2",
+        "и си ту",
+        "е си два"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Amazon S3",
+      "aliases": [
+        "S3",
+        "эс три",
+        "эс3"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "AWS Lambda",
+      "aliases": [
+        "амазон лямбда",
+        "авс лямбда"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Amazon EKS",
+      "aliases": [
+        "EKS",
+        "и кэй эс",
+        "е к с"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Google Cloud",
+      "aliases": [
+        "GCP",
+        "Google Cloud Platform",
+        "гугл клауд",
+        "джи си пи"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Google Kubernetes Engine",
+      "aliases": [
+        "GKE",
+        "джи кэй и"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Azure",
+      "aliases": [
+        "Microsoft Azure",
+        "ажур",
+        "азур",
+        "эжур"
+      ],
+      "ambiguous": [
+        "ажур",
+        "азур",
+        "эжур",
+        "Azure"
+      ]
+    },
+    {
+      "term": "Cloudflare",
+      "aliases": [
+        "Cloud Flare",
+        "клаудфлер",
+        "клаудфлейр",
+        "клаудфлэр"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Vercel",
+      "aliases": [
+        "версел",
+        "версель",
+        "верцел"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Netlify",
+      "aliases": [
+        "нетлифай",
+        "нетлифи"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Nginx",
+      "aliases": [
+        "энжинкс",
+        "энджинкс",
+        "нгинкс",
+        "энжинкса",
+        "энжинксе"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Apache HTTP Server",
+      "aliases": [
+        "Apache httpd",
+        "апач хттп",
+        "апач сервер"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Traefik",
+      "aliases": [
+        "трафик",
+        "трэфик",
+        "трэфика"
+      ],
+      "ambiguous": [
+        "трафик",
+        "трэфик",
+        "трэфика"
+      ]
+    },
+    {
+      "term": "Istio",
+      "aliases": [
+        "истио"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Prometheus",
+      "aliases": [
+        "прометеус",
+        "прометеуса",
+        "прометеусе",
+        "прометей"
+      ],
+      "ambiguous": [
+        "прометей",
+        "Prometheus"
+      ]
+    },
+    {
+      "term": "Grafana",
+      "aliases": [
+        "графана",
+        "графаны",
+        "графане",
+        "графану"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Loki",
+      "aliases": [
+        "локи"
+      ],
+      "ambiguous": [
+        "Loki",
+        "локи"
+      ]
+    },
+    {
+      "term": "Jaeger",
+      "aliases": [
+        "ягер",
+        "йегер",
+        "егерь"
+      ],
+      "ambiguous": [
+        "егерь",
+        "Jaeger"
+      ]
+    },
+    {
+      "term": "OpenTelemetry",
+      "aliases": [
+        "OTel",
+        "опентелеметри",
+        "опен телеметри",
+        "отел"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Sentry",
+      "aliases": [
+        "сентри"
+      ],
+      "ambiguous": [
+        "Sentry"
+      ]
+    },
+    {
+      "term": "Datadog",
+      "aliases": [
+        "Data Dog",
+        "датадог",
+        "дата дог"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Git",
+      "aliases": [
+        "гит",
+        "гита",
+        "гите",
+        "гитом",
+        "гіт"
+      ],
+      "ambiguous": [
+        "Git"
+      ]
+    },
+    {
+      "term": "GitHub",
+      "aliases": [
+        "Git Hub",
+        "гитхаб",
+        "гит хаб",
+        "гитхаба",
+        "гитхабе",
+        "гітхаб"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "GitLab",
+      "aliases": [
+        "Git Lab",
+        "гитлаб",
+        "гит лаб",
+        "гитлаба",
+        "гитлабе"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "GitHub Actions",
+      "aliases": [
+        "гитхаб экшенс",
+        "гитхаб экшены"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Jenkins",
+      "aliases": [
+        "дженкинс",
+        "дженкинса",
+        "дженкинсе"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Argo CD",
+      "aliases": [
+        "ArgoCD",
+        "арго си ди",
+        "аргосиди"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "npm",
+      "aliases": [
+        "эн пи эм",
+        "нпм"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "pnpm",
+      "aliases": [
+        "пи эн пи эм",
+        "пнпм"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Yarn",
+      "aliases": [
+        "ярн",
+        "ярна",
+        "ярне"
+      ],
+      "ambiguous": [
+        "Yarn",
+        "ярн",
+        "ярна",
+        "ярне"
+      ]
+    },
+    {
+      "term": "pip",
+      "aliases": [
+        "пип",
+        "пипа",
+        "пипе"
+      ],
+      "ambiguous": [
+        "pip"
+      ]
+    },
+    {
+      "term": "uv",
+      "aliases": [
+        "ю ви"
+      ],
+      "ambiguous": [
+        "uv"
+      ]
+    },
+    {
+      "term": "Poetry",
+      "aliases": [
+        "поэтри",
+        "поетри"
+      ],
+      "ambiguous": [
+        "Poetry"
+      ]
+    },
+    {
+      "term": "Conda",
+      "aliases": [
+        "конда",
+        "конды",
+        "конде"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Maven",
+      "aliases": [
+        "мавен",
+        "мэйвен",
+        "мавена"
+      ],
+      "ambiguous": [
+        "Maven"
+      ]
+    },
+    {
+      "term": "Gradle",
+      "aliases": [
+        "градл",
+        "грейдл",
+        "градла"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Cargo",
+      "aliases": [
+        "карго"
+      ],
+      "ambiguous": [
+        "Cargo",
+        "карго"
+      ]
+    },
+    {
+      "term": "NuGet",
+      "aliases": [
+        "нюгет",
+        "нугет",
+        "нюгета"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Composer",
+      "aliases": [
+        "композер",
+        "компоузер",
+        "композера"
+      ],
+      "ambiguous": [
+        "Composer",
+        "композер",
+        "компоузер",
+        "композера"
+      ]
+    },
+    {
+      "term": "Visual Studio Code",
+      "aliases": [
+        "VS Code",
+        "VSCode",
+        "ви эс код",
+        "вс код",
+        "вскод"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "IntelliJ IDEA",
+      "aliases": [
+        "IntelliJ",
+        "интеллиджей",
+        "интеллиджи айдиа"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "PyCharm",
+      "aliases": [
+        "Py Charm",
+        "пайчарм",
+        "пичарм",
+        "пайчарма",
+        "пайчарме"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Neovim",
+      "aliases": [
+        "Neo Vim",
+        "неовим",
+        "неовима",
+        "неовиме"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Vim",
+      "aliases": [
+        "вим",
+        "вима",
+        "виме"
+      ],
+      "ambiguous": [
+        "Vim"
+      ]
+    },
+    {
+      "term": "Postman",
+      "aliases": [
+        "постман",
+        "постмана",
+        "постмане"
+      ],
+      "ambiguous": [
+        "Postman"
+      ]
+    },
+    {
+      "term": "curl",
+      "aliases": [
+        "курл",
+        "кёрл",
+        "керл"
+      ],
+      "ambiguous": [
+        "curl"
+      ]
+    },
+    {
+      "term": "ESLint",
+      "aliases": [
+        "ES Lint",
+        "эслинт",
+        "эс линт"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Prettier",
+      "aliases": [
+        "преттиер",
+        "приттиер"
+      ],
+      "ambiguous": [
+        "Prettier"
+      ]
+    },
+    {
+      "term": "Ruff",
+      "aliases": [
+        "рафф",
+        "руфф"
+      ],
+      "ambiguous": [
+        "Ruff"
+      ]
+    },
+    {
+      "term": "mypy",
+      "aliases": [
+        "майпай",
+        "май пай"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "pytest",
+      "aliases": [
+        "Py Test",
+        "пайтест",
+        "пай тест",
+        "пайтеста"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Jest",
+      "aliases": [
+        "джест",
+        "джеста"
+      ],
+      "ambiguous": [
+        "Jest"
+      ]
+    },
+    {
+      "term": "Vitest",
+      "aliases": [
+        "ви тест",
+        "витест",
+        "витеста"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Playwright",
+      "aliases": [
+        "плейрайт",
+        "плейврайт",
+        "плейрайта"
+      ],
+      "ambiguous": [
+        "Playwright"
+      ]
+    },
+    {
+      "term": "Cypress",
+      "aliases": [
+        "сайпресс",
+        "сайпрес",
+        "сайпресса"
+      ],
+      "ambiguous": [
+        "Cypress"
+      ]
+    },
+    {
+      "term": "Selenium",
+      "aliases": [
+        "селениум",
+        "селениума",
+        "селениуме"
+      ],
+      "ambiguous": [
+        "Selenium"
+      ]
+    },
+    {
+      "term": "JUnit",
+      "aliases": [
+        "J Unit",
+        "джей юнит",
+        "джейюнит"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Testcontainers",
+      "aliases": [
+        "Test Containers",
+        "тестконтейнерс",
+        "тест контейнерс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "HTTP",
+      "aliases": [
+        "эйч ти ти пи",
+        "хттп"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "HTTPS",
+      "aliases": [
+        "эйч ти ти пи эс",
+        "хттпс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "TCP",
+      "aliases": [
+        "ти си пи",
+        "тцп"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "UDP",
+      "aliases": [
+        "ю ди пи",
+        "удп"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "DNS",
+      "aliases": [
+        "ди эн эс",
+        "днс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "TLS",
+      "aliases": [
+        "ти эл эс",
+        "тлс"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "SSH",
+      "aliases": [
+        "эс эс эйч",
+        "ссш"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "OAuth",
+      "aliases": [
+        "OAuth2",
+        "OAuth 2.0",
+        "оаут",
+        "оаус",
+        "оу аут"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "OpenID Connect",
+      "aliases": [
+        "OIDC",
+        "опен айди коннект",
+        "о ай ди си"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "JWT",
+      "aliases": [
+        "джей дабл ю ти",
+        "джей ви ти",
+        "жвт"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "JSON",
+      "aliases": [
+        "джейсон",
+        "джейсона",
+        "джейсоне"
+      ],
+      "ambiguous": [
+        "JSON",
+        "джейсон",
+        "джейсона",
+        "джейсоне"
+      ]
+    },
+    {
+      "term": "YAML",
+      "aliases": [
+        "ямл",
+        "ямль",
+        "ямла",
+        "ямле"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "Protocol Buffers",
+      "aliases": [
+        "Protobuf",
+        "протобаф",
+        "протобуф",
+        "протобафа"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "API",
+      "aliases": [
+        "апи",
+        "апі",
+        "эй пи ай",
+        "ей пі ай"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "SDK",
+      "aliases": [
+        "эс ди кэй",
+        "сдк"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "CLI",
+      "aliases": [
+        "си эл ай",
+        "цли"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "CI/CD",
+      "aliases": [
+        "CI CD",
+        "си ай си ди",
+        "сиай сиди"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "CORS",
+      "aliases": [
+        "корс",
+        "корса"
+      ],
+      "ambiguous": [
+        "CORS",
+        "корс",
+        "корса"
+      ]
+    },
+    {
+      "term": "CSRF",
+      "aliases": [
+        "си эс ар эф",
+        "цсрф"
+      ],
+      "ambiguous": []
+    },
+    {
+      "term": "XSS",
+      "aliases": [
+        "икс эс эс",
+        "икссс"
+      ],
+      "ambiguous": []
+    }
+  ]
+}

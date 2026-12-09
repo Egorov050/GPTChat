@@ -1,0 +1,6 @@
+mlx-qwen3-asr==0.4.4
+mlx==0.32.5
+mlx-metal==0.32.5
+numpy==2.4.6
+huggingface-hub==0.28.1
+regex==2026.12.6

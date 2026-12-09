@@ -1,0 +1,913 @@
+# category|canonical spelling|spoken aliases (semicolon separated)
+builtins|abs|абс;эй би эс
+builtins|aiter|эйитер;эй итер
+builtins|all|олл;ол
+builtins|anext|эй некст;эйнекст
+builtins|any|эни;эниэ
+builtins|ascii|аски;эски
+builtins|bin|бин
+builtins|bool|бул;буль;буул
+builtins|breakpoint|брейкпоинт;брейк пойнт
+builtins|bytearray|байтаррей;байт эррей;байт аррей
+builtins|bytes|байтс;байтз
+builtins|callable|коллабл;колэбл;каллэбл
+builtins|chr|си эйч ар;чар
+builtins|classmethod|классметод;класс метод;клас метод
+builtins|compile|компайл
+builtins|complex|комплекс
+builtins|delattr|делатр;дел аттр;дэл эттр
+builtins|dict|дикт;дикта;дикте
+builtins|dir|дир
+builtins|divmod|дивмод;див мод
+builtins|enumerate|энумерейт;энумерэйт;инумерейт
+builtins|eval|эвал;ивал
+builtins|exec|экзек;эксек
+builtins|filter|филтер
+builtins|float|флоат;флоут;флоата
+builtins|format|формат
+builtins|frozenset|фрозенсет;фроузен сет;фрозен сет
+builtins|getattr|гетатр;гет аттр;гет эттр
+builtins|globals|глобалс;глоубалз
+builtins|hasattr|хазатр;хас аттр;хэз эттр
+builtins|hash|хэш;хеш
+builtins|help|хелп
+builtins|hex|хекс
+builtins|id|айди;ай ди
+builtins|input|инпут;инпута;инпуте
+builtins|int|инт;инта;инте
+builtins|isinstance|изинстанс;из инстанс;ис инстанс
+builtins|issubclass|иссабкласс;из сабкласс;ис сабкласс
+builtins|iter|итер;итэр
+builtins|len|лен;лэн
+builtins|list|лист;листа;листе
+builtins|locals|локалс;лоукалз
+builtins|map|мэп;мэпа;мап;мапа
+builtins|max|макс
+builtins|memoryview|мемори вью;меморивью
+builtins|min|мин
+builtins|next|некст;нэкст
+builtins|object|обджект;обжект
+builtins|oct|окт
+builtins|open|оупен;опен
+builtins|ord|орд
+builtins|pow|пау;поу
+builtins|print|принт;принта
+builtins|property|проперти;пропертиес
+builtins|range|рейндж;рэйндж;рейнджа;рендж
+builtins|repr|репр;рэпр
+builtins|reversed|реверсед;риверст
+builtins|round|раунд
+builtins|set|сет;сэт;сета;сете
+builtins|setattr|сетатр;сет аттр;сэт эттр
+builtins|slice|слайс;слайса
+builtins|sorted|сортед;сортэд
+builtins|staticmethod|статикметод;статик метод;стэтик метод
+builtins|str|стр;стэр;эс ти ар;стринг тип
+builtins|sum|сам;сум
+builtins|super|супер;супер вызов
+builtins|tuple|тапл;тупл;тьюпл;тапла;тупла
+builtins|type|тайп;тайпа
+builtins|vars|варс;варз
+builtins|zip|зип;зипа
+constants|None|нон;нан;ноун
+constants|True|тру;труе
+constants|False|фолс;фолз
+constants|NotImplemented|нот имплементед;нотимплементед
+constants|Ellipsis|эллипсис;элипсис
+keywords|def|деф;дэф
+keywords|return|ретерн;ритёрн;ретёрн
+keywords|lambda|лямбда;ламбда
+keywords|global|глобал;глоубал
+keywords|nonlocal|нонлокал;нон локал;нонлоукал
+keywords|yield|йилд;йелд;илд;йилдить
+keywords|yield from|йилд фром;йелд фром;илд фром
+keywords|async|асинк;эйсинк
+keywords|await|эвейт;эуэйт;авейт
+keywords|raise|рейз;рэйз;рейс
+keywords|try|трай
+keywords|except|эксепт;эксэпт
+keywords|finally|файнали;файнэлли
+keywords|with|виз;уиз;вис
+keywords|as|эз
+keywords|for|фор
+keywords|while|вайл;уайл
+keywords|break|брейк;брэйк
+keywords|continue|континью;континьюэ
+keywords|pass|пасс;пас
+keywords|assert|ассерт;асерт
+keywords|import|импорт
+keywords|from|фром
+keywords|class|класс ключевое слово;клас ключевое слово
+keywords|del|дел;дэл
+keywords|is|из оператор;ис оператор
+keywords|in|ин оператор
+keywords|not|нот оператор
+keywords|and|энд оператор
+keywords|or|ор оператор
+keywords|match|мэтч;матч
+keywords|case|кейс;кэйс
+calls|args|аргс;аргз;аргсы
+calls|kwargs|кваргс;кваргз;кейворд аргс;кв аргс
+calls|*args|звездочка аргс;звёздочка аргс;стар аргс
+calls|**kwargs|две звездочки кваргс;две звёздочки кваргс;дабл стар кваргс
+calls|*values|звездочка вэльюс;стар вэльюс
+calls|**options|две звездочки опшнс;дабл стар опшнс
+calls|LEGB|легб;лэгб;эл и джи би;эл е гэ бэ
+calls|wrapper|враппер;враппером;враппера;рэппер функция
+calls|closure|клоужер;кложер
+calls|namespace|неймспейс;нейм спейс
+calls|scope|скоуп;скоп область
+calls|callable object|коллабл обджект;каллэбл обджект
+calls|first-class function|ферст класс фанкшн;фёрст класс фанкшен
+calls|higher-order function|хайер ордер фанкшн;хай ордер фанкшен
+calls|positional-only|позишнл онли;позишенал онли
+calls|keyword-only|кейворд онли;киворд онли
+calls|default argument|дефолт аргумент;дифолт аргьюмент
+calls|late binding|лейт байндинг;лэйт байндинг
+calls|early binding|ёрли байндинг;эрли байндинг
+calls|call stack|кол стек;колл стэк
+calls|stack frame|стек фрейм;стэк фрейм
+calls|unpacking|анпакинг;анпэкинг
+calls|packing|пакинг;пэкинг
+calls|докстринг|док стринг;док-стринг;докстринк
+calls|замыкание|
+calls|рекурсия|
+calls|позиционный аргумент|пазицонный аргумент
+calls|именованный аргумент|именованый аргумент
+calls|область видимости|облость видимости
+calls|базовый случай рекурсии|базовый кейс рекурсии
+calls|вложенная функция|вложеная функция
+calls|декоратор|дикоратор;декаротор
+calls|декоратор с параметрами|дикоратор с параметрами
+calls|аннотация типов|анотация типов
+calls|ленивое вычисление|линивое вычисление
+calls|генераторное выражение|генераторное вырожение
+calls|итерируемый объект|итерирумый объект;итерируемый обьект
+calls|протокол итерации|протакол итерации
+calls|контекстный менеджер|контексный менеджер
+oop|self|селф;сэлф;селфа;селфе
+oop|cls|си эл эс;цлс
+oop|MRO|эм ар оу;эм эр о;мро
+oop|ООП|о о п;о-о-п
+oop|SOLID|солид;эс оу эл ай ди
+oop|duck typing|дак тайпинг;дак тайпин;дак типинг
+oop|monkey patching|манки патчинг;монки патчинг
+oop|name mangling|нейм манглинг;нейм мэнглинг
+oop|getter|геттер;гетер
+oop|setter|сеттер;сетер
+oop|deleter|делитер;дилитер
+oop|descriptor|дескриптор английское;дискриптор английское
+oop|metaclass|метакласс английское;мета клас английское
+oop|инкапсуляция|инкапсуляцыя;инкопсуляция
+oop|полиморфизм|полеморфизм;палеморфизм
+oop|наследование|наследавание
+oop|композиция|кампозиция
+oop|дескриптор|дискриптор
+oop|метакласс|мета класс;мета-класс
+oop|экземпляр класса|экземплар класса
+oop|связанный метод|связаный метод
+oop|переопределение метода|переоприделение метода
+oop|поверхностная копия|поверхносная копия
+oop|неизменяемый объект|не изменяемый объект
+oop|подсчёт ссылок|подсчет сылок
+oop|сборка мусора|зборка мусора
+dunder|__new__|дандер нью;дандыр нью;дандер new;метод нью
+dunder|__init__|дандер инит;дандыр инит;дандер init;метод инит;инит;инита;ините
+dunder|__del__|дандер дел;дандер дэл
+dunder|__repr__|дандер репр;дандер рэпр
+dunder|__str__|дандер стр;дандер эс ти ар
+dunder|__bytes__|дандер байтс
+dunder|__format__|дандер формат
+dunder|__lt__|дандер эл ти
+dunder|__le__|дандер эл и
+dunder|__eq__|дандер икью;дандер и кью;дандер экью
+dunder|__ne__|дандер эн и
+dunder|__gt__|дандер джи ти
+dunder|__ge__|дандер джи и
+dunder|__hash__|дандер хэш;дандер хеш
+dunder|__bool__|дандер бул
+dunder|__getattr__|дандер гетатр;дандер гет аттр
+dunder|__getattribute__|дандер гет атрибьют;дандер гетатрибьют
+dunder|__setattr__|дандер сетатр;дандер сет аттр
+dunder|__delattr__|дандер делатр;дандер дел аттр
+dunder|__get__|дандер гет;дандер гэт
+dunder|__set__|дандер сет;дандер сэт
+dunder|__delete__|дандер делит
+dunder|__set_name__|дандер сет нейм
+dunder|__slots__|дандер слотс;слотс;слотсы
+dunder|__dict__|дандер дикт
+dunder|__class__|дандер класс;дандер клас
+dunder|__bases__|дандер бейсиз
+dunder|__mro__|дандер эм ар оу;дандер мро
+dunder|__init_subclass__|дандер инит сабкласс
+dunder|__class_getitem__|дандер класс гет айтем
+dunder|__call__|дандер кол;дандер колл
+dunder|__len__|дандер лен;дандер лэн
+dunder|__getitem__|дандер гетайтем;дандер гет айтем
+dunder|__setitem__|дандер сетайтем;дандер сет айтем
+dunder|__delitem__|дандер делайтем;дандер дел айтем
+dunder|__iter__|дандер итер
+dunder|__next__|дандер некст;дандер нэкст
+dunder|__contains__|дандер контейнс
+dunder|__reversed__|дандер реверсед
+dunder|__enter__|дандер энтер;дандер ентер
+dunder|__exit__|дандер экзит;дандер эксит
+dunder|__aenter__|дандер эй энтер
+dunder|__aexit__|дандер эй экзит
+dunder|__aiter__|дандер эй итер
+dunder|__anext__|дандер эй некст
+dunder|__await__|дандер эвейт
+dunder|__add__|дандер эдд;дандер адд
+dunder|__radd__|дандер ар эдд
+dunder|__iadd__|дандер ай эдд
+dunder|__sub__|дандер саб
+dunder|__mul__|дандер мал;дандер мул
+dunder|__truediv__|дандер тру див
+dunder|__floordiv__|дандер флор див
+dunder|__mod__|дандер мод
+dunder|__pow__|дандер пау
+dunder|__matmul__|дандер мэтмал;дандер матмул
+dunder|__index__|дандер индекс
+dunder|__int__|дандер инт
+dunder|__float__|дандер флоат
+dunder|__name__|дандер нейм
+dunder|__qualname__|дандер квол нейм;дандер квалнейм
+dunder|__doc__|дандер док
+dunder|__wrapped__|дандер враппед;дандер рэпт
+dunder|__annotations__|дандер аннотейшнс
+dunder|__defaults__|дандер дефолтс
+dunder|__kwdefaults__|дандер кей дабл ю дефолтс
+dunder|__closure__|дандер клоужер
+dunder|__code__|дандер код
+dunder|__globals__|дандер глобалс
+dunder|__module__|дандер модуль
+dunder|__all__|дандер олл
+dunder|__import__|дандер импорт
+dunder|__match_args__|дандер мэтч аргс
+dunder|__post_init__|дандер пост инит
+stdlib|functools|фанктулз;функтулз;фанк тулз
+stdlib|functools.wraps|фанктулз врапс;функтулз врапс;фанк тулз рапс;functools wraps
+stdlib|functools.partial|фанктулз паршал;функтулз паршиал
+stdlib|functools.partialmethod|фанктулз паршал метод
+stdlib|functools.lru_cache|фанктулз эл ар ю кэш;функтулз лру кеш
+stdlib|functools.cache|фанктулз кэш;функтулз кеш
+stdlib|functools.cached_property|фанктулз кэшт проперти;функтулз кэшд проперти
+stdlib|functools.reduce|фанктулз редьюс;функтулз ридьюс
+stdlib|functools.singledispatch|фанктулз сингл диспатч
+stdlib|functools.total_ordering|фанктулз тотал ордеринг
+stdlib|wraps|врапс;рапс;рэпс
+stdlib|partial|паршал;паршиал
+stdlib|lru_cache|эл ар ю кэш;лру кэш;лру кеш
+stdlib|cached_property|кэшд проперти;кэшт проперти
+stdlib|itertools|айтертулз;итер тулз;итертулз;айтэртулс
+stdlib|itertools.chain|итертулз чейн;айтертулз чейн
+stdlib|itertools.islice|итертулз айслайс;айтертулз ай слайс
+stdlib|itertools.count|итертулз каунт
+stdlib|itertools.cycle|итертулз сайкл
+stdlib|itertools.repeat|итертулз рипит
+stdlib|itertools.product|итертулз продакт
+stdlib|itertools.permutations|итертулз пермьютейшнс
+stdlib|itertools.combinations|итертулз комбинейшнс
+stdlib|itertools.combinations_with_replacement|итертулз комбинейшнс виз реплейсмент
+stdlib|itertools.accumulate|итертулз аккумулейт
+stdlib|itertools.groupby|итертулз груп бай
+stdlib|itertools.tee|итертулз ти
+stdlib|itertools.zip_longest|итертулз зип лонгест
+stdlib|itertools.takewhile|итертулз тейквайл
+stdlib|itertools.dropwhile|итертулз дропвайл
+stdlib|itertools.filterfalse|итертулз фильтр фолс
+stdlib|itertools.starmap|итертулз стар мэп
+stdlib|itertools.pairwise|итертулз пэйрвайз
+stdlib|itertools.batched|итертулз бэтчд
+stdlib|collections|коллекшнс;колекшнс
+stdlib|collections.Counter|коллекшнс каунтер
+stdlib|collections.defaultdict|коллекшнс дефолт дикт
+stdlib|collections.deque|коллекшнс дек;коллекшнс дэк
+stdlib|collections.namedtuple|коллекшнс неймд тапл
+stdlib|collections.ChainMap|коллекшнс чейн мэп
+stdlib|Counter|каунтер
+stdlib|defaultdict|дефолтдикт;дефолт дикт
+stdlib|deque|дек;дэк
+stdlib|namedtuple|неймдтапл;неймд тапл;неймд тупл
+stdlib|dataclasses|дата классы модуль;дата классез;датаклассез
+stdlib|dataclass|датакласс;дата класс;дейта класс
+stdlib|dataclasses.field|датаклассез филд;дата классез филд
+stdlib|dataclasses.asdict|датаклассез эз дикт
+stdlib|dataclasses.replace|датаклассез реплейс
+stdlib|BaseModel|бейсмодел;бейс модел;бэйс модель
+stdlib|field_validator|филд валидатор;филдвалидатор
+stdlib|model_validator|модел валидатор;моделвалидатор
+stdlib|model_dump|модел дамп
+stdlib|model_validate|модел валидейт
+stdlib|Field|филд
+stdlib|ConfigDict|конфиг дикт;конфигдикт
+stdlib|ValidationError|валидейшн эррор;валидейшен эррор
+stdlib|abc|эй би си
+stdlib|ABC|эй би си класс
+stdlib|abstractmethod|абстрактметод;абстракт метод
+stdlib|typing|тайпинг;тайпин
+stdlib|typing.Any|тайпинг эни
+stdlib|typing.Optional|тайпинг опшнл
+stdlib|typing.Union|тайпинг юнион
+stdlib|typing.Callable|тайпинг коллабл
+stdlib|typing.Iterable|тайпинг итерабл
+stdlib|typing.Iterator|тайпинг итерейтор
+stdlib|typing.Generator|тайпинг дженерейтор
+stdlib|typing.Protocol|тайпинг протокол
+stdlib|typing.TypeVar|тайпинг тайп вар
+stdlib|typing.Generic|тайпинг дженерик
+stdlib|typing.Self|тайпинг селф
+stdlib|typing.Literal|тайпинг литерал
+stdlib|typing.TypedDict|тайпинг тайпд дикт
+stdlib|typing.Annotated|тайпинг аннотейтед
+stdlib|contextlib|контекстлиб;контекст либ
+stdlib|contextlib.contextmanager|контекстлиб контекстменеджер;контекст либ контекст менеджер
+stdlib|contextlib.ExitStack|контекстлиб экзит стек
+stdlib|contextlib.suppress|контекстлиб сапресс
+stdlib|inspect|инспект
+stdlib|inspect.signature|инспект сигнатур;инспект сигначер
+stdlib|inspect.currentframe|инспект каррент фрейм
+stdlib|inspect.stack|инспект стек
+stdlib|copy.copy|копи копи
+stdlib|copy.deepcopy|копи дипкопи;копи дип копи
+stdlib|deepcopy|дипкопи;дип копи
+stdlib|weakref|викреф;уикреф
+stdlib|gc|джи си;гэ це
+stdlib|sys|сис
+stdlib|sys.getrecursionlimit|сис гет рекёржн лимит;сис гет рекурсион лимит
+stdlib|sys.setrecursionlimit|сис сет рекёржн лимит
+stdlib|os|оу эс;о эс
+stdlib|os.path|оу эс пас;о эс паф
+stdlib|pathlib|паслиб;патлиб;пафлиб
+stdlib|pathlib.Path|паслиб пас;патлиб пат
+stdlib|json|джейсон;джей сон
+stdlib|json.loads|джейсон лоадс;джейсон лоудз
+stdlib|json.dumps|джейсон дампс
+stdlib|pickle|пикл
+stdlib|math|мэс;мэт;матх
+stdlib|math.sqrt|мэс сквер рут;матх скрт
+stdlib|math.isclose|мэс изклоуз
+stdlib|statistics|статистикс
+stdlib|random|рандом;рэндом
+stdlib|random.seed|рандом сид
+stdlib|decimal.Decimal|десимал десимал;децимал децимал
+stdlib|fractions.Fraction|фрэкшнс фрэкшн
+stdlib|enum.Enum|энум энум
+stdlib|logging|логгинг;логинг
+stdlib|traceback|трейсбек;трэйсбэк
+stdlib|unittest|юниттест;юнит тест модуль
+stdlib|pytest|пай тест;пайтест
+stdlib|asyncio|асинкио;асинк ай оу
+stdlib|asyncio.run|асинкио ран
+stdlib|asyncio.gather|асинкио гэзер
+stdlib|threading|трединг;срединг
+stdlib|multiprocessing|мультипроцессинг
+methods|append|аппенд;эппенд;апенд
+methods|extend|экстенд;икстенд
+methods|insert|инсерт;инсёрт
+methods|remove|ремув;римув
+methods|pop|поп
+methods|clear|клир
+methods|copy|копи
+methods|index|индекс
+methods|count|каунт
+methods|sort|сорт
+methods|reverse|реверс;риверс
+methods|keys|киз;кийс
+methods|values|вэльюс;вальюс;вэльюз
+methods|items|айтемс;айтемз
+methods|get|гет;гэт
+methods|update|апдейт;апдэйт
+methods|setdefault|сет дефолт;сетдефолт
+methods|popitem|поп айтем;попайтем
+methods|fromkeys|фром киз;фромкиз
+methods|add|эдд;адд
+methods|discard|дискард
+methods|union|юнион
+methods|intersection|интерсекшн
+methods|difference|дифференс;диференс
+methods|symmetric_difference|симметрик дифференс
+methods|issubset|из сабсет
+methods|issuperset|из суперсет
+methods|isdisjoint|из дисджойнт
+methods|split|сплит
+methods|rsplit|ар сплит
+methods|splitlines|сплит лайнс;сплитлайнс
+methods|join|джойн;джоин
+methods|strip|стрип
+methods|lstrip|эл стрип
+methods|rstrip|ар стрип
+methods|replace|реплейс;риплейс
+methods|find|файнд
+methods|rfind|ар файнд
+methods|startswith|стартсвиз;стартс виз
+methods|endswith|эндсвиз;эндс виз
+methods|lower|лоуэр;ловер
+methods|upper|аппер;апер
+methods|casefold|кейсфолд;кейс фолд
+methods|capitalize|кэпиталайз
+methods|title|тайтл
+methods|isalnum|из алнам
+methods|isalpha|из альфа
+methods|isdigit|из диджит
+methods|isspace|из спейс
+methods|removeprefix|ремув префикс
+methods|removesuffix|ремув суффикс
+methods|encode|энкод;инкод
+methods|decode|декод;дикод
+generator|send|сенд;сэнд
+generator|throw|сроу;троу
+generator|close|клоуз;клоус
+file|read|рид
+file|readline|ридлайн;рид лайн
+file|readlines|ридлайнс;рид лайнс
+file|write|райт
+file|writelines|райтлайнс;райт лайнс
+file|tell|телл;тэл
+file|seek|сик
+file|flush|флаш;флэш
+file|encoding|энкодинг;инкодинг
+file|mode|моуд
+file|errors|эррорс;эрорс
+file|newline|ньюлайн;нью лайн
+file|buffering|бафферинг;буферинг
+file|UTF-8|ю ти эф восемь;утф восемь
+numpy|np.ndarray|эн пи эн ди эррей;эн пи эндаррей
+numpy|ndarray|эндаррей;эн ди эррей;эндиаррей
+numpy|dtype|дитайп;ди тайп;дтайп
+numpy|shape|шейп;шэйп;шейпа
+numpy|ndim|эн дим;эндим
+numpy|size|сайз;сайза
+numpy|axis|аксис;эксис;аксиса
+numpy|axes|эксиз;аксиз
+numpy|broadcasting|бродкастинг;броадкастинг;бродкастин
+numpy|view|вью;вьюха
+numpy|strides|страйдс;страйдз
+numpy|reshape|решейп;ришейп
+numpy|ravel|рэвел;равел
+numpy|flatten|флэттен;флаттен
+numpy|transpose|транспоуз
+numpy|astype|эстайп;ас тайп
+numpy|np.array|эн пи эррей;эн пи аррей
+numpy|np.asarray|эн пи эз эррей;эн пи асэррей
+numpy|np.arange|эн пи эрейндж;эн пи арейндж
+numpy|np.linspace|эн пи линспейс;эн пи лин спейс
+numpy|np.zeros|эн пи зирос;эн пи зироуз
+numpy|np.ones|эн пи уанс;эн пи ванз
+numpy|np.empty|эн пи эмпти
+numpy|np.full|эн пи фул
+numpy|np.eye|эн пи ай
+numpy|np.mean|эн пи мин;эн пи мийн
+numpy|np.median|эн пи медиан
+numpy|np.std|эн пи эс ти ди
+numpy|np.var|эн пи вар
+numpy|np.sum|эн пи сам
+numpy|np.min|эн пи минимум;эн пи мин минимум;эн пи мин
+numpy|np.max|эн пи макс
+numpy|np.argmax|эн пи аргмакс
+numpy|np.argmin|эн пи аргмин
+numpy|np.where|эн пи веэр;эн пи уэр
+numpy|np.select|эн пи селект
+numpy|np.unique|эн пи юник
+numpy|np.sort|эн пи сорт
+numpy|np.argsort|эн пи аргсорт
+numpy|np.concatenate|эн пи конкатенейт
+numpy|np.stack|эн пи стек
+numpy|np.vstack|эн пи ви стек
+numpy|np.hstack|эн пи эйч стек
+numpy|np.split|эн пи сплит
+numpy|np.copy|эн пи копи
+numpy|np.shares_memory|эн пи шерс мемори;эн пи шеарс мемори
+numpy|np.may_share_memory|эн пи мэй шер мемори
+numpy|np.isnan|эн пи из нан
+numpy|np.isfinite|эн пи из файнайт
+numpy|np.allclose|эн пи олл клоуз
+numpy|np.dot|эн пи дот
+numpy|np.matmul|эн пи мэтмал
+numpy|np.linalg.norm|эн пи линалг норм
+numpy|np.linalg.solve|эн пи линалг солв
+numpy|np.random.default_rng|эн пи рандом дефолт эр эн джи
+numpy|np.random.seed|эн пи рандом сид
+numpy|np.nan|эн пи нэн;эн пи нан
+numpy|np.newaxis|эн пи нью аксис
+numpy|boolean mask|булиан маск;булеан маск
+numpy|fancy indexing|фэнси индексинг;фанси индексинг
+numpy|векторизация|вектаризация
+numpy|булева маска|булевая маска;булева масска
+pandas|Series|сириес;сириэс;сириз;сериес;сириеса
+pandas|DataFrame|датафрейм;дата фрейм;дейтафрейм;датафрейма;датафрейме
+pandas|pd.Series|пи ди сириес;пэ дэ сириес
+pandas|pd.DataFrame|пи ди датафрейм;пэ дэ дата фрейм
+pandas|Index|индекс класс
+pandas|MultiIndex|мультииндекс;малти индекс
+pandas|loc|лок;лока;локе
+pandas|iloc|айлок;ай лок;илок;айлока
+pandas|at|эт индексатор
+pandas|iat|ай эт;айэт
+pandas|sort_values|сорт вэльюс;сорт вальюс;сорт вэльюз
+pandas|sort_index|сорт индекс
+pandas|isna|изна;исна;из эн эй
+pandas|notna|нотна;нот эн эй
+pandas|fillna|филна;филл на;фил эн эй
+pandas|dropna|дропна;дроп на;дроп эн эй
+pandas|groupby|групбай;груп бай;групп бай
+pandas|agg|эгг;агг;эгрегейт
+pandas|aggregate|эгригейт;агрегейт
+pandas|transform|трансформ
+pandas|apply|эплай;аплай
+pandas|nunique|эн юник;нюник;ньюник
+pandas|value_counts|вэлью каунтс;валью каунтс
+pandas|pivot_table|пивот тейбл;пивот тэйбл;пивоттэйбл
+pandas|pivot|пивот;пивэт
+pandas|melt|мелт;мэлт
+pandas|merge|мердж;мёрдж;мерджить
+pandas|concat|конкат;конкэт
+pandas|how|хау
+pandas|left_on|лефт он
+pandas|right_on|райт он
+pandas|reset_index|ресет индекс;ризет индекс
+pandas|set_index|сет индекс;сэт индекс
+pandas|rename|ренейм;ринейм
+pandas|drop|дроп
+pandas|drop_duplicates|дроп дубликейтс
+pandas|duplicated|дубликейтед
+pandas|query|квери;квири
+pandas|isin|изин;ис ин
+pandas|between|битвин
+pandas|head|хед;хэд
+pandas|tail|тейл;тэйл
+pandas|describe|дескрайб;дискрайб
+pandas|info|инфо
+pandas|dtypes|дитайпс;ди тайпс
+pandas|columns|коламнс;колумнс;коламз
+pandas|to_numpy|ту нампай;ту нумпай
+pandas|to_dict|ту дикт
+pandas|pd.read_csv|пи ди рид си эс ви
+pandas|read_csv|рид си эс ви;рид цсв
+pandas|to_csv|ту си эс ви;ту цсв
+pandas|read_excel|рид эксель;рид эксел
+pandas|to_excel|ту эксель
+pandas|read_parquet|рид паркет
+pandas|to_parquet|ту паркет
+pandas|iterrows|итерроус;итер роуз
+pandas|itertuples|итертаплс;итер туплс
+pandas|rolling|роллинг;роулинг
+pandas|expanding|экспандинг
+pandas|resample|рисэмпл;ресемпл
+pandas|shift|шифт
+pandas|diff|дифф;диф
+pandas|pct_change|пи си ти чейндж
+pandas|NaN|нэн;н а н
+pandas|pd.NA|пи ди эн эй
+pandas|NaT|эн эй ти
+pandas|str.contains|стр контейнс;эс ти ар контейнс
+pandas|str.extract|стр экстракт;эс ти ар экстракт
+pandas|str.replace|стр реплейс;эс ти ар реплейс
+pandas|str.match|стр мэтч
+pandas|str.fullmatch|стр фул мэтч
+pandas|str.split|стр сплит
+regex|re.search|рэ сёрч;ре серч;ар и сёрч
+regex|re.match|рэ мэтч;ре матч;ар и мэтч
+regex|re.fullmatch|рэ фул мэтч;ре фулматч;ар и фул мэтч
+regex|re.findall|рэ файнд олл;ре файндол;ар и файнд олл
+regex|re.finditer|рэ файнд итер;ре файндитер
+regex|re.sub|рэ саб;ре саб;ар и саб
+regex|re.subn|рэ саб эн
+regex|re.split|рэ сплит;ре сплит
+regex|re.compile|рэ компайл;ре компайл
+regex|re.escape|рэ эскейп;ре эскейп
+regex|re.IGNORECASE|рэ игнор кейс;ре игноркейс
+regex|re.MULTILINE|рэ мультилайн;ре мульти лайн
+regex|re.DOTALL|рэ дот олл;ре дотол
+regex|re.VERBOSE|рэ вербоуз
+regex|group|груп;групп метод
+regex|groups|групс;группс
+regex|groupdict|груп дикт
+regex|span|спэн;спан
+regex|pattern|паттерн;пэттерн
+regex|flags|флагс;флэгс
+regex|regex|регекс;реджекс;регэксп;регексп
+regex|lookahead|лукэхед;лук эхед
+regex|lookbehind|лукбихайнд;лук бихайнд
+regex|non-capturing group|нон кэпчуринг груп
+regex|захватывающая группа|захватываюшя группа
+regex|квантификатор|квантифекатор
+time|datetime|дейттайм;дейт тайм;дэйттайм;дата тайм
+time|timedelta|таймдельта;тайм дельта;таймделта
+time|datetime.datetime|дейттайм дейттайм
+time|datetime.date|дейттайм дейт
+time|datetime.time|дейттайм тайм
+time|datetime.timezone|дейттайм таймзоун
+time|datetime.now|дейттайм нау
+time|datetime.fromtimestamp|дейттайм фром таймстэмп
+time|datetime.strptime|дейттайм стрптайм
+time|datetime.strftime|дейттайм стрфтайм
+time|strptime|стрптайм;стр пи тайм;эс ти ар пи тайм
+time|strftime|стрфтайм;стр эф тайм;эс ти ар эф тайм
+time|fromisoformat|фром айсо формат
+time|isoformat|айсо формат;изо формат
+time|astimezone|эз таймзоун;ас таймзон
+time|tzinfo|ти зет инфо;тз инфо
+time|zoneinfo|зоун инфо;зон инфо
+time|ZoneInfo|зоун инфо класс
+time|UTC|ю ти си;у тэ це
+time|Unix timestamp|юникс таймстэмп;уникс таймстамп;юникс тайм стемп
+time|timestamp|таймстэмп;таймстамп;тайм стемп
+time|pd.Timestamp|пи ди таймстэмп
+time|pd.Timedelta|пи ди таймдельта
+time|pd.to_datetime|пи ди ту дейттайм
+time|to_datetime|ту дейттайм;ту дейт тайм
+time|to_timedelta|ту таймдельта;ту тайм дельта
+time|dt|ди ти;дэ тэ
+time|tz_localize|ти зет локалайз;тз локалайз
+time|tz_convert|ти зет конверт;тз конверт
+plots|matplotlib|матплотлиб;мат плот либ
+plots|pyplot|пайплот;пай плот
+plots|plt.subplots|пи эл ти сабплотс;пэ эл тэ сабплотс
+plots|plt.show|пи эл ти шоу;пэ эл тэ шоу
+plots|plt.plot|пи эл ти плот
+plots|plt.bar|пи эл ти бар
+plots|plt.hist|пи эл ти хист
+plots|plt.scatter|пи эл ти скаттер
+plots|plt.xlabel|пи эл ти икс лейбл
+plots|plt.ylabel|пи эл ти вай лейбл
+plots|plt.legend|пи эл ти легенд
+plots|plt.title|пи эл ти тайтл
+plots|figsize|фигсайз;фиг сайз
+plots|subplot|сабплот;саб плот
+plots|subplots|сабплотс;саб плотс
+plots|bar chart|бар чарт;барчарт
+plots|histogram|хистограм;хистограмм
+plots|line plot|лайн плот;лайнплот
+plots|scatter plot|скаттер плот;скэтер плот
+plots|legend|ледженд;легенд
+plots|xlabel|икс лейбл
+plots|ylabel|вай лейбл
+plots|xlim|икс лим
+plots|ylim|вай лим
+plots|seaborn|сиборн;си борн
+keywords|if|иф
+keywords|elif|элиф;элиф
+keywords|else|элс;элсе
+exceptions|BaseException|бейс эксепшн;бэйс эксепшен
+exceptions|BaseExceptionGroup|бейс эксепшн груп
+exceptions|Exception|эксепшн;эксепшен
+exceptions|ExceptionGroup|эксепшн груп
+exceptions|ArithmeticError|арифметик эррор;аритметик эррор
+exceptions|AssertionError|ассершн эррор;асершен эрор
+exceptions|AttributeError|атрибьют эррор;атрибут эрор
+exceptions|BlockingIOError|блокинг ай оу эррор
+exceptions|BrokenPipeError|брокен пайп эррор
+exceptions|BufferError|баффер эррор;буфер эррор
+exceptions|ChildProcessError|чайлд процесс эррор
+exceptions|ConnectionError|коннекшн эррор;конекшен эрор
+exceptions|ConnectionAbortedError|коннекшн абортед эррор
+exceptions|ConnectionRefusedError|коннекшн рефьюзд эррор
+exceptions|ConnectionResetError|коннекшн ресет эррор
+exceptions|EOFError|и оу эф эррор;е о эф эррор
+exceptions|FileExistsError|файл экзистс эррор
+exceptions|FileNotFoundError|файл нот фаунд эррор;файлнотфаунд эрор
+exceptions|FloatingPointError|флоатинг пойнт эррор
+exceptions|GeneratorExit|дженерейтор экзит;генератор экзит
+exceptions|ImportError|импорт эррор
+exceptions|IndentationError|индентейшн эррор;индентейшен эрор
+exceptions|IndexError|индекс эррор;индексэрор
+exceptions|InterruptedError|интерраптед эррор
+exceptions|IsADirectoryError|из э директори эррор
+exceptions|KeyError|ки эррор;кей эррор;киэрор
+exceptions|KeyboardInterrupt|киборд интеррапт;кейборд интеррапт
+exceptions|LookupError|лукап эррор;лук ап эррор
+exceptions|MemoryError|мемори эррор
+exceptions|ModuleNotFoundError|модуль нот фаунд эррор
+exceptions|NameError|нейм эррор;неймэрор
+exceptions|NotADirectoryError|нот э директори эррор
+exceptions|NotImplementedError|нот имплементед эррор
+exceptions|OSError|оу эс эррор;о эс эрор
+exceptions|WindowsError|виндоус эррор;виндовс эрор
+exceptions|OverflowError|оверфлоу эррор
+exceptions|PermissionError|пермишн эррор;пермиссион эрор
+exceptions|ProcessLookupError|процесс лукап эррор
+exceptions|PythonFinalizationError|питон файнализейшн эррор
+exceptions|RecursionError|рекурсион эррор;рекёржн эррор;рекурсия эррор
+exceptions|ReferenceError|референс эррор
+exceptions|RuntimeError|рантайм эррор;ран тайм эрор
+exceptions|StopAsyncIteration|стоп асинк итерейшн
+exceptions|StopIteration|стоп итерейшн;стопитерейшн;стоп итератион
+exceptions|SyntaxError|синтакс эррор;синтаксэрор
+exceptions|SystemError|систем эррор
+exceptions|SystemExit|систем экзит
+exceptions|TabError|таб эррор
+exceptions|TimeoutError|таймаут эррор
+exceptions|TypeError|тайп эррор;тайпэрор;тайперрор
+exceptions|UnboundLocalError|анбаунд локал эррор;анбаундлоукал эрор
+exceptions|UnicodeError|юникод эррор
+exceptions|UnicodeDecodeError|юникод декод эррор
+exceptions|UnicodeEncodeError|юникод энкод эррор
+exceptions|UnicodeTranslateError|юникод транслейт эррор
+exceptions|ValueError|вэлью эррор;валью эррор;вэльюэрор
+exceptions|ZeroDivisionError|зиро дивижн эррор;зеро дивижен эрор
+exceptions|Warning|ворнинг
+exceptions|UserWarning|юзер ворнинг
+exceptions|DeprecationWarning|деприкейшн ворнинг
+exceptions|PendingDeprecationWarning|пендинг деприкейшн ворнинг
+exceptions|SyntaxWarning|синтакс ворнинг
+exceptions|RuntimeWarning|рантайм ворнинг
+exceptions|FutureWarning|фьючер ворнинг
+exceptions|ImportWarning|импорт ворнинг
+exceptions|UnicodeWarning|юникод ворнинг
+exceptions|BytesWarning|байтс ворнинг
+exceptions|ResourceWarning|ресурс ворнинг
+exceptions|EncodingWarning|энкодинг ворнинг
+exceptions|EnvironmentError|энвайронмент эррор
+exceptions|IOError|ай оу эррор;ай о эррор
+dunder|__build_class__|дандер билд класс
+dunder|__abs__|дандер абс
+dunder|__round__|дандер раунд
+dunder|__trunc__|дандер транк
+dunder|__floor__|дандер флор
+dunder|__ceil__|дандер сил
+dunder|__neg__|дандер нег
+dunder|__pos__|дандер поз
+dunder|__invert__|дандер инверт
+dunder|__getstate__|дандер гет стейт
+dunder|__setstate__|дандер сет стейт
+dunder|__reduce__|дандер редьюс
+dunder|__reduce_ex__|дандер редьюс экс
+stdlib|itertools.compress|итертулз компресс
+stdlib|itertools.chain.from_iterable|итертулз чейн фром итерабл
+stdlib|functools.update_wrapper|фанктулз апдейт враппер;функтулз апдейт враппер
+stdlib|functools.cmp_to_key|фанктулз си эм пи ту ки
+stdlib|functools.singledispatchmethod|фанктулз сингл диспатч метод
+stdlib|functools.Placeholder|фанктулз плейсхолдер
+theory|функция как объект|
+theory|параметр|
+theory|аргумент|
+theory|позиционный параметр|
+theory|только позиционный параметр|
+theory|только именованный параметр|
+theory|передача по позиции|
+theory|передача по имени|
+theory|значение по умолчанию|
+theory|распаковка при вызове|
+theory|распаковка при присваивании|
+theory|кадр вызова|
+theory|стек вызовов|
+theory|локальная область видимости|
+theory|внешняя область видимости|
+theory|глобальная область видимости|
+theory|встроенная область видимости|
+theory|правило LEGB|правило легб;правило лэгб
+theory|внешняя функция|
+theory|сохранённая переменная|
+theory|исходная функция|
+theory|обёртка|
+theory|порядок применения декораторов|
+theory|порядок вызова обёрток|
+theory|генераторная функция|
+theory|исчерпание генератора|
+theory|чтение по строкам|
+theory|файловый объект|
+theory|позиция в файле|
+theory|кодировка|
+theory|поэлементная операция|
+theory|тип элементов|
+theory|форма массива|
+theory|ось массива|
+theory|срез|
+theory|представление общих данных|
+theory|выборка по списку индексов|
+theory|выбор по метке|
+theory|выбор по позиции|
+theory|фильтрация по условию|
+theory|пропущенное значение|
+theory|группировка|
+theory|агрегация|
+theory|сводная таблица|
+theory|объединение по ключу|
+theory|левое соединение|
+theory|правое соединение|
+theory|внутреннее соединение|
+theory|внешнее соединение|
+theory|регулярное выражение|
+theory|шаблон|
+theory|совпадение|
+theory|незахватывающая группа|
+theory|жадный квантификатор|
+theory|ленивый квантификатор|
+theory|граница слова|
+theory|начало строки|
+theory|конец строки|
+theory|класс символов|
+theory|экранирование|
+theory|момент времени|
+theory|длительность|
+theory|разбор даты|
+theory|форматирование даты|
+theory|часовой пояс|
+theory|наивная дата|
+theory|осведомлённая дата|
+theory|столбчатая диаграмма|
+theory|гистограмма|
+theory|линейный график|
+theory|диаграмма рассеяния|
+theory|ось X|ось икс
+theory|ось Y|ось игрек;ось вай
+theory|подпись оси|
+theory|легенда|
+theory|масштаб|
+theory|сравнение категорий|
+theory|распределение значений|
+theory|динамика во времени|
+theory|связь двух величин|
+theory|объект|
+theory|класс|
+theory|экземпляр|
+theory|атрибут класса|
+theory|атрибут экземпляра|
+theory|создание объекта|
+theory|инициализация объекта|
+theory|специальный метод|
+theory|метод сравнения|
+theory|базовый класс|
+theory|дочерний класс|
+theory|множественное наследование|
+theory|порядок поиска методов|
+theory|иерархия исключений|
+theory|свой класс ошибки|
+theory|протокол обхода|
+theory|протокол контекстного менеджера|
+theory|проверка полей|
+theory|изменяемый объект|
+theory|неизменяемый объект|
+theory|глубокая копия|
+theory|вложенный список|
+theory|присваивание имени|
+theory|идентичность объектов|
+theory|равенство объектов|
+regex|\d|бэкслеш ди;бэк слеш ди
+regex|\s|бэкслеш эс;бэк слеш эс
+regex|\w|бэкслеш дабл ю;бэк слеш дабл ю
+regex|\b|бэкслеш би;бэк слеш би
+regex|^|символ карет;символ циркумфлекс
+regex|$|символ доллар
+regex|(?:...)|незахватывающая группа синтаксис
+regex|{2}|фигурные скобки два
+syntax|/|символ слеш;разделитель слеш
+syntax|*|символ звездочка;символ звёздочка
+syntax|**|двойная звездочка;двойная звёздочка
+file|режим r|режим эр
+file|режим w|режим дабл ю
+file|режим a|режим эй
+pandas|.str.contains|точка стр контейнс
+pandas|.str.extract|точка стр экстракт
+pandas|.str.replace|точка стр реплейс
+stdlib|@dataclass|собака датакласс;собачка дата класс
+methods|center|сентер;сэнтер
+methods|expandtabs|экспанд табс
+methods|format_map|формат мэп
+methods|isascii|из аски
+methods|isdecimal|из десимал
+methods|isidentifier|из идентифайер
+methods|islower|из лоуэр
+methods|isnumeric|из ньюмерик
+methods|isprintable|из принтабл
+methods|istitle|из тайтл
+methods|isupper|из аппер
+methods|ljust|эл джаст
+methods|maketrans|мейк транс
+methods|partition|партишн
+methods|rindex|ар индекс
+methods|rjust|ар джаст
+methods|rpartition|ар партишн
+methods|swapcase|своп кейс
+methods|translate|транслейт
+methods|zfill|зет фил;зи фил
+methods|difference_update|дифференс апдейт
+methods|intersection_update|интерсекшн апдейт
+methods|symmetric_difference_update|симметрик дифференс апдейт
+methods|as_integer_ratio|эз интеджер рейшио
+methods|bit_count|бит каунт
+methods|bit_length|бит ленгс;бит ленгт
+methods|conjugate|конжугейт;коньюгейт
+methods|denominator|деноминейтор
+methods|from_bytes|фром байтс
+methods|imag|имэдж
+methods|numerator|ньюмерейтор
+methods|real|риал
+methods|to_bytes|ту байтс
+methods|fromhex|фром хекс
+methods|is_integer|из интеджер
+methods|c_contiguous|си контигьюэс
+methods|cast|каст;кэст
+methods|contiguous|контигьюэс
+methods|f_contiguous|эф контигьюэс
+methods|itemsize|айтем сайз
+methods|nbytes|эн байтс
+methods|obj|обж;обдж
+methods|readonly|рид онли
+methods|release|релиз;рилиз
+methods|suboffsets|саб оффсетс
+methods|tobytes|ту байтс слитно
+methods|tolist|ту лист
+methods|toreadonly|ту рид онли
+methods|from_number|фром намбер
