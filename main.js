@@ -542,7 +542,7 @@ async function smoke() {
       await win.webContents.executeJavaScript('window.__streamArticle = document.querySelector(".message:last-child")');
     } finally { finishStream(); }
     await streamCheck;
-    await win.webContents.executeJavaScript('new Promise(resolve => setTimeout(resolve, 150))');
+    await win.webContents.executeJavaScript(`new Promise((resolve,reject)=>{const deadline=Date.now()+5000;const timer=setInterval(()=>{if(document.querySelector('.message:last-child .text')?.textContent.trim()==='First streaming part and final part'){clearInterval(timer);resolve();}else if(Date.now()>deadline){clearInterval(timer);reject(new Error('Final streaming response did not finish rendering'));}},20);})`);
     assert.equal(await win.webContents.executeJavaScript('window.__streamArticle === document.querySelector(".message:last-child")'), true);
     assert.equal(await win.webContents.executeJavaScript('document.querySelector(".message:last-child .text").textContent.trim()'), 'First streaming part and final part');
     console.log('SELF_TEST_PASS: response is visible during streaming and DOM remains stable on completion');
