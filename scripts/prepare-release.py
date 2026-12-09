@@ -83,6 +83,11 @@ def prepare():
     for file in [ROOT / 'defaults.json', ROOT / 'release/config.json']:
         shutil.copy2(file, tools / file.name)
     artifacts = [archive('runtime-tools.tar.gz', [(file, str(file.relative_to(tools))) for file in sorted(tools.rglob('*')) if file.is_file()])]
+    python_base=Path.home()/'Library/Application Support/GPT Chat/python'
+    python_folder=python_base/f'cpython-{CONFIG["python"]}-macos-aarch64-none'
+    if not python_folder.is_dir():
+        raise ValueError('Install the pinned standalone Python before preparing release')
+    artifacts.append(archive('python-runtime.tar.gz',[(file,str(file.relative_to(python_base))) for file in sorted(python_folder.rglob('*')) if file.is_file() and '__pycache__' not in file.parts]))
     for backend in [
         ('tinyasr-en-ru-uk', '.tinyasr-installed'), ('qwen3-asr-0.6b', '.asr-installed'),
         ('qwen3-asr-1.7b', '.qwen17-installed'), ('gigaam-v4-rnnt', '.gigaam-installed')

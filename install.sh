@@ -59,6 +59,8 @@ tar -xzf "$CACHE/notices.tar.gz" -C "$STAGING"
 export UV_PYTHON_INSTALL_DIR="$DATA_ROOT/python"
 export UV_PYTHON_BIN_DIR="$DATA_ROOT/python-bin"
 export UV_LINK_MODE=copy
+tar -xzf "$CACHE/python-runtime.tar.gz" -C "$DATA_ROOT/python"
+export UV_PYTHON_DOWNLOADS=never
 "$STAGING/uv" python install "$PYTHON_VERSION" --no-bin
 "$STAGING/uv" venv --relocatable --managed-python --python "$PYTHON_VERSION" --no-project "$STAGING/.venv"
 "$STAGING/uv" pip install --python "$STAGING/.venv/bin/python" --no-index --find-links "$STAGING/wheelhouse" --require-hashes -r "$STAGING/requirements.lock"

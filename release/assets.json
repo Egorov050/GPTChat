@@ -48,13 +48,18 @@
     },
     {
       "name": "GPT-Chat-macOS-arm64.zip",
-      "bytes": 122252797,
-      "sha256": "91d4ff604840b61032dfc59efb249a2edd2eb0f28b489fac50163b928137c0bb"
+      "bytes": 122254622,
+      "sha256": "10d63572736ca422ea75664bd3adf8ec26c064d062219a2b7a695f356c54182c"
     },
     {
       "name": "notices.tar.gz",
       "bytes": 21282,
       "sha256": "d710bb76888af62e3ae6643cf184f09ca68d5474475e82d2652b250f22eac519"
+    },
+    {
+      "name": "python-runtime.tar.gz",
+      "bytes": 21113392,
+      "sha256": "ececf917dd303474e3dfbca093ca07a22fb8fb426277b7333a90f5fb2f1e8b5c"
     }
   ]
 }
